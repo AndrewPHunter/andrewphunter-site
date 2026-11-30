@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="1320" viewBox="0 0 1240 1320" role="img" aria-labelledby="title desc">
+<title id="title">The same actor, now using inference</title><desc id="desc">The actor builds context, asks a model to interpret intent, checks the proposal, and handles permitted calls. Tool results return to execution state. The actor continues the loop, replies, or hands work back to the representative.</desc>
+<rect width="1240" height="1320" fill="#fafaf5"/>
+<style>text{font-family:Arial,Helvetica,sans-serif;fill:#0e1524}.heading{font-family:Georgia,serif;font-size:42px}.label{font-size:27px;font-weight:600}.body{font-size:24px}.small{font-size:22px;fill:#53606c}.kicker{font-family:monospace;font-size:19px;letter-spacing:2px;fill:#a57c2e}</style>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#53606c" stroke-width="1.5"/></marker></defs>
+<text x="50" y="50" class="kicker" text-anchor="start"><tspan x="50" dy="0">AGENTS IN PRODUCTION · PART II</tspan></text>
+<text x="50" y="110" class="heading" text-anchor="start"><tspan x="50" dy="0">Put inference inside the decision process</tspan></text>
+<text x="50" y="154" class="body" text-anchor="start"><tspan x="50" dy="0">The actor carries the conversation through successive model calls.</tspan></text>
+<rect x="110" y="200" width="620" height="80" rx="6" fill="#0e1524" stroke="none" stroke-width="2"/>
+<text x="420" y="234" class="label" style="fill:#fafaf5" text-anchor="middle"><tspan x="420" dy="0">Representative’s request</tspan></text>
+<text x="420" y="263" class="small" style="fill:#fafaf5" text-anchor="middle"><tspan x="420" dy="0">“Can we move the delivery until they’re back?”</tspan></text>
+<rect x="50" y="320" width="740" height="760" rx="6" fill="none" stroke="#a57c2e" stroke-width="2"/>
+<text x="80" y="359" class="kicker" text-anchor="start"><tspan x="80" dy="0">AGENT · ACTOR USING INFERENCE</tspan></text>
+<rect x="110" y="395" width="620" height="90" rx="6" fill="#e4ebe3" stroke="none" stroke-width="2"/>
+<text x="420" y="430" class="label" text-anchor="middle"><tspan x="420" dy="0">Build context from owned state</tspan></text>
+<text x="420" y="465" class="small" text-anchor="middle"><tspan x="420" dy="0">Request, conversation, results, available tools</tspan></text>
+<rect x="110" y="555" width="620" height="90" rx="6" fill="#f0e7d4" stroke="none" stroke-width="2"/>
+<text x="420" y="590" class="label" text-anchor="middle"><tspan x="420" dy="0">Request an interpretation</tspan></text>
+<text x="420" y="625" class="small" text-anchor="middle"><tspan x="420" dy="0">Proposed tool call, question, or response</tspan></text>
+<rect x="110" y="715" width="620" height="100" rx="6" fill="#e4ebe3" stroke="none" stroke-width="2"/>
+<text x="420" y="753" class="label" text-anchor="middle"><tspan x="420" dy="0">Check the proposal</tspan></text>
+<text x="420" y="789" class="small" text-anchor="middle"><tspan x="420" dy="0">Allowed operation, valid inputs, execution limits</tspan></text>
+<rect x="110" y="935" width="620" height="90" rx="6" fill="#e4ebe3" stroke="none" stroke-width="2"/>
+<text x="420" y="971" class="label" text-anchor="middle"><tspan x="420" dy="0">Add the result to working state</tspan></text>
+<text x="420" y="1005" class="small" text-anchor="middle"><tspan x="420" dy="0">Use what we learned to continue the conversation</tspan></text>
+<path d="M650 280 V395" fill="none" stroke="#53606c" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M420 485 V555" fill="none" stroke="#53606c" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M420 645 V715" fill="none" stroke="#53606c" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M420 815 V935" fill="none" stroke="#53606c" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="440" y="864" class="small" text-anchor="start"><tspan x="440" dy="0">Refusal, clarification,</tspan><tspan x="440" dy="29">or accepted response</tspan></text>
+<rect x="850" y="535" width="340" height="130" rx="6" fill="#f0e7d4" stroke="none" stroke-width="2"/>
+<text x="1020" y="577" class="label" text-anchor="middle"><tspan x="1020" dy="0">Model service</tspan></text>
+<text x="1020" y="614" class="small" text-anchor="middle"><tspan x="1020" dy="0">Inference runs here</tspan><tspan x="1020" dy="29">Context in, proposal out</tspan></text>
+<path d="M730 600 H850" fill="none" stroke="#53606c" stroke-width="2.5" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<rect x="850" y="715" width="340" height="170" rx="6" fill="#e4ebe3" stroke="none" stroke-width="2"/>
+<text x="1020" y="758" class="label" text-anchor="middle"><tspan x="1020" dy="0">Order system</tspan></text>
+<text x="1020" y="797" class="small" text-anchor="middle"><tspan x="1020" dy="0">Checks its own rules</tspan><tspan x="1020" dy="29">Reads or changes</tspan><tspan x="1020" dy="29">the order it owns</tspan></text>
+<path d="M730 765 H850" fill="none" stroke="#53606c" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="790" y="744" class="small" text-anchor="middle"><tspan x="790" dy="0">Call</tspan></text>
+<path d="M1020 885 V980 H730" fill="none" stroke="#53606c" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="1040" y="925" class="small" text-anchor="start"><tspan x="1040" dy="0">Result</tspan></text>
+<path d="M110 980 H80 V440 H110" fill="none" stroke="#53606c" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="110" y="1060" class="small" text-anchor="start"><tspan x="110" dy="0">Continue the loop</tspan></text>
+<rect x="110" y="1145" width="620" height="100" rx="6" fill="#0e1524" stroke="none" stroke-width="2"/>
+<text x="420" y="1185" class="label" style="fill:#fafaf5" text-anchor="middle"><tspan x="420" dy="0">Reply or hand back to the representative</tspan></text>
+<text x="420" y="1220" class="small" style="fill:#fafaf5" text-anchor="middle"><tspan x="420" dy="0">The actor determines when the loop stops.</tspan></text>
+<path d="M420 1025 V1145" fill="none" stroke="#53606c" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="440" y="1115" class="small" text-anchor="start"><tspan x="440" dy="0">Stop</tspan></text>
+<text x="50" y="1295" class="small" text-anchor="start"><tspan x="50" dy="0">Logical responsibilities: the model and order system remain separate services.</tspan></text>
+</svg>
