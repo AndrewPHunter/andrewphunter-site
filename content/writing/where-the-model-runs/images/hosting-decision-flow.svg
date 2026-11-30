@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="1430" viewBox="0 0 1320 1430" role="img" aria-labelledby="title desc">
+<title id="title">Choose a starting point, then approve the use</title><desc id="desc">First ask whether a specific requirement or economic case justifies owning inference with a team to operate it. If yes, evaluate self-hosting. Otherwise, start with managed inference if an established cloud platform exists, or a direct API if it does not. Every candidate then undergoes governance and validation, including the evidence and staffing needed to sustain approval. Approve a defined use when requirements and evidence are met; otherwise revisit the model, provider, deployment, or task.</desc>
+<rect width="1320" height="1430" fill="#fafaf5"/>
+<style>text{font-family:Arial,Helvetica,sans-serif;fill:#0e1524}.heading{font-family:Georgia,serif;font-size:42px}.label{font-size:27px;font-weight:600}.body{font-size:25px}.small{font-size:23px;fill:#53606c}.kicker{font-family:monospace;font-size:20px;letter-spacing:2px;fill:#a57c2e}.row{font-size:19px;font-weight:600;letter-spacing:1px;fill:#806022}</style>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#53606c" stroke-width="1.5"/></marker></defs>
+<text x="60" y="60" class="kicker"><tspan x="60" dy="0">AGENTS IN PRODUCTION · PART I</tspan></text>
+<text x="60" y="120" class="heading"><tspan x="60" dy="0">A starting point, then an approval decision</tspan></text>
+<path d="M660 175.0 L1210.0 265 L660 355.0 L110.0 265 Z" fill="#f0e7d4" stroke="#b99a59" stroke-width="1.5"/>
+<text x="660" y="251" class="label" text-anchor="middle"><tspan x="660" dy="0">Does a specific requirement or economic case</tspan><tspan x="660" dy="35">justify a team operating inference?</tspan></text>
+<path d="M660 355 V390 H410 V415" fill="none" stroke="#53606c" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="460" y="383" class="small"><tspan x="460" dy="0">No</tspan></text>
+<path d="M1210 265 H1280 V660 H1080 V690" fill="none" stroke="#53606c" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="1228" y="330" class="small"><tspan x="1228" dy="0">Yes</tspan></text>
+<path d="M410 415.0 L755.0 505 L410 595.0 L65.0 505 Z" fill="#f0e7d4" stroke="#b99a59" stroke-width="1.5"/>
+<text x="410" y="491" class="label" text-anchor="middle"><tspan x="410" dy="0">Established cloud platform</tspan><tspan x="410" dy="35">and operating practices?</tspan></text>
+<path d="M410 595 V630 H240 V690" fill="none" stroke="#53606c" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="258" y="625" class="small"><tspan x="258" dy="0">No</tspan></text>
+<path d="M410 595 V630 H660 V690" fill="none" stroke="#53606c" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="580" y="625" class="small"><tspan x="580" dy="0">Yes</tspan></text>
+<rect x="60" y="690" width="360" height="170" rx="5" fill="#e4ebe3"/>
+<text x="240" y="733" class="label" text-anchor="middle"><tspan x="240" dy="0">Start with direct API</tspan></text>
+<text x="240" y="775" class="small" text-anchor="middle"><tspan x="240" dy="0">Use provider-operated</tspan><tspan x="240" dy="29">inference while building</tspan><tspan x="240" dy="29">the application.</tspan></text>
+<rect x="480" y="690" width="360" height="170" rx="5" fill="#e4ebe3"/>
+<text x="660" y="733" class="label" text-anchor="middle"><tspan x="660" dy="0">Start with managed</tspan></text>
+<text x="660" y="775" class="small" text-anchor="middle"><tspan x="660" dy="0">Use the cloud platform</tspan><tspan x="660" dy="29">and operating practices</tspan><tspan x="660" dy="29">already in place.</tspan></text>
+<rect x="900" y="690" width="360" height="170" rx="5" fill="#f0e7d4"/>
+<text x="1080" y="733" class="label" text-anchor="middle"><tspan x="1080" dy="0">Assess self-hosting</tspan></text>
+<text x="1080" y="775" class="small" text-anchor="middle"><tspan x="1080" dy="0">Fund serving operations</tspan><tspan x="1080" dy="29">and assurance alongside</tspan><tspan x="1080" dy="29">the hardware.</tspan></text>
+<path d="M240 860 V905 H660" fill="none" stroke="#53606c" stroke-width="2.5"/>
+<path d="M1080 860 V905 H660" fill="none" stroke="#53606c" stroke-width="2.5"/>
+<path d="M660 860 V950" fill="none" stroke="#53606c" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M660 950.0 L1225.0 1050 L660 1150.0 L95.0 1050 Z" fill="#f0e7d4" stroke="#b99a59" stroke-width="1.5"/>
+<text x="660" y="1028" class="label" text-anchor="middle"><tspan x="660" dy="0">Can we validate and govern this use,</tspan><tspan x="660" dy="34">with the evidence and people</tspan><tspan x="660" dy="34">to sustain approval?</tspan></text>
+<path d="M660 1150 V1180 H330 V1220" fill="none" stroke="#53606c" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M660 1150 V1180 H990 V1220" fill="none" stroke="#53606c" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="360" y="1175" class="small"><tspan x="360" dy="0">Yes</tspan></text>
+<text x="940" y="1175" class="small"><tspan x="940" dy="0">No</tspan></text>
+<rect x="60" y="1220" width="540" height="150" rx="5" fill="#0e1524"/>
+<text x="330" y="1262" class="label" text-anchor="middle" style="fill:#fafaf5"><tspan x="330" dy="0">Approve the defined use</tspan></text>
+<text x="330" y="1305" class="small" text-anchor="middle" style="fill:#e0e5e1"><tspan x="330" dy="0">Assign operating owners and keep</tspan><tspan x="330" dy="32">the approved conditions in force.</tspan></text>
+<rect x="720" y="1220" width="540" height="150" rx="5" fill="#f0e7d4"/>
+<text x="990" y="1262" class="label" text-anchor="middle"><tspan x="990" dy="0">Revisit the candidate</tspan></text>
+<text x="990" y="1305" class="small" text-anchor="middle"><tspan x="990" dy="0">Change model, provider, or deployment,</tspan><tspan x="990" dy="32">or narrow the task; then reassess.</tspan></text>
+</svg>

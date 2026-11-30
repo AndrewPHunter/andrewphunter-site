@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="1300" viewBox="0 0 1320 1300" role="img" aria-labelledby="title desc">
+<title id="title">Compare the three hosting choices</title><desc id="desc">Three columns compare direct APIs, managed inference, and self-hosting across starting fit, model configuration, access and location, capacity and recovery, operations, and approval evidence.</desc>
+<rect width="1320" height="1300" fill="#fafaf5"/>
+<style>text{font-family:Arial,Helvetica,sans-serif;fill:#0e1524}.heading{font-family:Georgia,serif;font-size:42px}.label{font-size:27px;font-weight:600}.body{font-size:25px}.small{font-size:23px;fill:#53606c}.kicker{font-family:monospace;font-size:20px;letter-spacing:2px;fill:#a57c2e}.row{font-size:19px;font-weight:600;letter-spacing:1px;fill:#806022}</style>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#53606c" stroke-width="1.5"/></marker></defs>
+<text x="60" y="60" class="kicker"><tspan x="60" dy="0">AGENTS IN PRODUCTION · PART I</tspan></text>
+<text x="60" y="120" class="heading"><tspan x="60" dy="0">What each choice gives you</tspan></text>
+<text x="60" y="164" class="body"><tspan x="60" dy="0">Start with the operating fit. Confirm the controls and approval evidence.</tspan></text>
+<rect x="60" y="210" width="380" height="990" rx="5" fill="#e4ebe3"/>
+<rect x="60" y="210" width="380" height="76" rx="5" fill="#0e1524"/>
+<text x="82" y="258" class="label" style="fill:#fafaf5"><tspan x="82" dy="0">Direct API</tspan></text>
+<text x="82" y="324" class="row"><tspan x="82" dy="0">STARTING FIT</tspan></text>
+<text x="82" y="363" class="small"><tspan x="82" dy="0">Small team without an</tspan><tspan x="82" dy="30">established cloud platform.</tspan></text>
+<path d="M82 446 H418" stroke="#c7cec5"/>
+<text x="82" y="469" class="row"><tspan x="82" dy="0">MODEL CONFIGURATION</tspan></text>
+<text x="82" y="508" class="small"><tspan x="82" dy="0">Choose exposed models</tspan><tspan x="82" dy="30">and versions. Provider</tspan><tspan x="82" dy="30">controls the serving stack.</tspan></text>
+<path d="M82 591 H418" stroke="#c7cec5"/>
+<text x="82" y="614" class="row"><tspan x="82" dy="0">ACCESS AND LOCATION</tspan></text>
+<text x="82" y="653" class="small"><tspan x="82" dy="0">Provider endpoint, routing,</tspan><tspan x="82" dy="30">and supported geography</tspan><tspan x="82" dy="30">and data-handling controls.</tspan></text>
+<path d="M82 736 H418" stroke="#c7cec5"/>
+<text x="82" y="759" class="row"><tspan x="82" dy="0">CAPACITY AND RECOVERY</tspan></text>
+<text x="82" y="798" class="small"><tspan x="82" dy="0">Buy service commitments.</tspan><tspan x="82" dy="30">Design application fallback</tspan><tspan x="82" dy="30">for provider interruption.</tspan></text>
+<path d="M82 881 H418" stroke="#c7cec5"/>
+<text x="82" y="904" class="row"><tspan x="82" dy="0">OPERATIONS</tspan></text>
+<text x="82" y="943" class="small"><tspan x="82" dy="0">Provider operates inference.</tspan><tspan x="82" dy="30">Your team integrates and</tspan><tspan x="82" dy="30">evaluates the application.</tspan></text>
+<path d="M82 1026 H418" stroke="#c7cec5"/>
+<text x="82" y="1049" class="row"><tspan x="82" dy="0">APPROVAL EVIDENCE</tspan></text>
+<text x="82" y="1088" class="small"><tspan x="82" dy="0">Assess provider evidence</tspan><tspan x="82" dy="30">and validate the intended</tspan><tspan x="82" dy="30">use in your application.</tspan></text>
+<rect x="470" y="210" width="380" height="990" rx="5" fill="#e4ebe3"/>
+<rect x="470" y="210" width="380" height="76" rx="5" fill="#0e1524"/>
+<text x="492" y="258" class="label" style="fill:#fafaf5"><tspan x="492" dy="0">Managed inference</tspan></text>
+<text x="492" y="324" class="row"><tspan x="492" dy="0">STARTING FIT</tspan></text>
+<text x="492" y="363" class="small"><tspan x="492" dy="0">Organization with an</tspan><tspan x="492" dy="30">established cloud platform.</tspan></text>
+<path d="M492 446 H828" stroke="#c7cec5"/>
+<text x="492" y="469" class="row"><tspan x="492" dy="0">MODEL CONFIGURATION</tspan></text>
+<text x="492" y="508" class="small"><tspan x="492" dy="0">Select model versions.</tspan><tspan x="492" dy="30">Custom deployments add</tspan><tspan x="492" dy="30">configuration control.</tspan></text>
+<path d="M492 591 H828" stroke="#c7cec5"/>
+<text x="492" y="614" class="row"><tspan x="492" dy="0">ACCESS AND LOCATION</tspan></text>
+<text x="492" y="653" class="small"><tspan x="492" dy="0">Configure private access</tspan><tspan x="492" dy="30">and processing boundaries</tspan><tspan x="492" dy="30">through cloud controls.</tspan></text>
+<path d="M492 736 H828" stroke="#c7cec5"/>
+<text x="492" y="759" class="row"><tspan x="492" dy="0">CAPACITY AND RECOVERY</tspan></text>
+<text x="492" y="798" class="small"><tspan x="492" dy="0">Select on-demand or</tspan><tspan x="492" dy="30">provisioned capacity.</tspan><tspan x="492" dy="30">Plan recovery deployments.</tspan></text>
+<path d="M492 881 H828" stroke="#c7cec5"/>
+<text x="492" y="904" class="row"><tspan x="492" dy="0">OPERATIONS</tspan></text>
+<text x="492" y="943" class="small"><tspan x="492" dy="0">Cloud runs the service.</tspan><tspan x="492" dy="30">Your platform team manages</tspan><tspan x="492" dy="30">deployment and integration.</tspan></text>
+<path d="M492 1026 H828" stroke="#c7cec5"/>
+<text x="492" y="1049" class="row"><tspan x="492" dy="0">APPROVAL EVIDENCE</tspan></text>
+<text x="492" y="1088" class="small"><tspan x="492" dy="0">Use provider evidence; fund</tspan><tspan x="492" dy="30">remaining model validation</tspan><tspan x="492" dy="30">and application approval.</tspan></text>
+<rect x="880" y="210" width="380" height="990" rx="5" fill="#f0e7d4"/>
+<rect x="880" y="210" width="380" height="76" rx="5" fill="#0e1524"/>
+<text x="902" y="258" class="label" style="fill:#fafaf5"><tspan x="902" dy="0">Self-hosting</tspan></text>
+<text x="902" y="324" class="row"><tspan x="902" dy="0">STARTING FIT</tspan></text>
+<text x="902" y="363" class="small"><tspan x="902" dy="0">Control or economics justifies</tspan><tspan x="902" dy="30">a team operating inference.</tspan></text>
+<path d="M902 446 H1238" stroke="#c7cec5"/>
+<text x="902" y="469" class="row"><tspan x="902" dy="0">MODEL CONFIGURATION</tspan></text>
+<text x="902" y="508" class="small"><tspan x="902" dy="0">Pin weights, precision,</tspan><tspan x="902" dy="30">runtime, and deployment.</tspan><tspan x="902" dy="30">Own their validation.</tspan></text>
+<path d="M902 591 H1238" stroke="#c7cec5"/>
+<text x="902" y="614" class="row"><tspan x="902" dy="0">ACCESS AND LOCATION</tspan></text>
+<text x="902" y="653" class="small"><tspan x="902" dy="0">Design the serving network,</tspan><tspan x="902" dy="30">placement, outbound access,</tspan><tspan x="902" dy="30">and logging yourself.</tspan></text>
+<path d="M902 736 H1238" stroke="#c7cec5"/>
+<text x="902" y="759" class="row"><tspan x="902" dy="0">CAPACITY AND RECOVERY</tspan></text>
+<text x="902" y="798" class="small"><tspan x="902" dy="0">Size and maintain capacity,</tspan><tspan x="902" dy="30">spares, and failover on</tspan><tspan x="902" dy="30">owned or rented hardware.</tspan></text>
+<path d="M902 881 H1238" stroke="#c7cec5"/>
+<text x="902" y="904" class="row"><tspan x="902" dy="0">OPERATIONS</tspan></text>
+<text x="902" y="943" class="small"><tspan x="902" dy="0">Your team runs inference,</tspan><tspan x="902" dy="30">including upgrades, patching,</tspan><tspan x="902" dy="30">and incident response.</tspan></text>
+<path d="M902 1026 H1238" stroke="#c7cec5"/>
+<text x="902" y="1049" class="row"><tspan x="902" dy="0">APPROVAL EVIDENCE</tspan></text>
+<text x="902" y="1088" class="small"><tspan x="902" dy="0">Own missing model evidence,</tspan><tspan x="902" dy="30">ongoing validation, and</tspan><tspan x="902" dy="30">serving-control assurance.</tspan></text>
+<text x="60" y="1253" class="body"><tspan x="60" dy="0">Every route needs approval for the intended use before production.</tspan></text>
+</svg>
