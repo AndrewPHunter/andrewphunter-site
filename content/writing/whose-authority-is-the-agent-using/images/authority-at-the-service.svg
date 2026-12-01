@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="1170" viewBox="0 0 1320 1170" role="img" aria-labelledby="title desc"><title id="title">The service authorizes the operation, not the model</title><desc id="desc">The employee authenticates to the application. The travel actor obtains a downstream credential under configured delegation. Its proposed booking reaches a service that verifies caller authority, traveler access and approval, then records requester and acting workload.</desc><rect width="1320" height="1170" fill="#fafaf5"/>
+<style>text{font-family:Arial,Helvetica,sans-serif;fill:#0e1524}.heading{font-family:Georgia,serif;font-size:40px}.label{font-size:26px;font-weight:600}.body{font-size:24px}.small{font-size:22px;fill:#53606c}.kicker{font-family:monospace;font-size:19px;letter-spacing:2px;fill:#a57c2e}.risk{font-size:24px;fill:#943f36}</style><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#53606c" stroke-width="1.5"/></marker></defs>
+<text x="50" y="48" class="kicker" text-anchor="start"><tspan x="50" dy="0">AGENTS IN PRODUCTION · PART VI</tspan></text>
+<text x="50" y="108" class="heading" text-anchor="start"><tspan x="50" dy="0">Carry authority outside the model’s interpretation</tspan></text>
+<rect x="60" y="165" width="700" height="100" rx="8" fill="#f0e7d4"/>
+<text x="410" y="205" class="label" text-anchor="middle"><tspan x="410" dy="0">Authenticated employee request</tspan></text>
+<text x="410" y="241" class="small" text-anchor="middle"><tspan x="410" dy="0">User identity established by the application</tspan></text>
+<path d="M410 265 V315" fill="none" stroke="#53606c" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="60" y="315" width="700" height="190" rx="8" fill="#e4ebe3"/>
+<text x="90" y="356" class="label" text-anchor="start"><tspan x="90" dy="0">Travel actor</tspan></text>
+<text x="90" y="399" class="body" text-anchor="start"><tspan x="90" dy="0">Inference proposes: hotel, traveler, dates, amount.</tspan><tspan x="90" dy="33">Code checks the proposed work and obtains</tspan><tspan x="90" dy="33">credentials through configured delegation.</tspan></text>
+<rect x="870" y="315" width="390" height="190" rx="8" fill="#f0e7d4"/>
+<text x="1065" y="356" class="label" text-anchor="middle"><tspan x="1065" dy="0">Authorization server</tspan></text>
+<text x="1065" y="399" class="small" text-anchor="middle"><tspan x="1065" dy="0">Is this workload allowed</tspan><tspan x="1065" dy="33">to act for this caller,</tspan><tspan x="1065" dy="33">for this service and scope?</tspan></text>
+<path d="M760 380 H870" fill="none" stroke="#53606c" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="815" y="361" class="small" text-anchor="middle"><tspan x="815" dy="0">Request</tspan></text>
+<path d="M870 464 H760" fill="none" stroke="#53606c" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="815" y="494" class="small" text-anchor="middle"><tspan x="815" dy="0">Token</tspan></text>
+<path d="M410 505 V565" fill="none" stroke="#53606c" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="60" y="565" width="700" height="100" rx="8" fill="#f0e7d4"/>
+<text x="410" y="605" class="label" text-anchor="middle"><tspan x="410" dy="0">Proposed operation + downstream credential</tspan></text>
+<text x="410" y="641" class="small" text-anchor="middle"><tspan x="410" dy="0">Credential attached by code, outside model context</tspan></text>
+<path d="M410 665 V725" fill="none" stroke="#53606c" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="60" y="725" width="700" height="215" rx="8" fill="#e4ebe3"/>
+<text x="90" y="767" class="label" text-anchor="start"><tspan x="90" dy="0">Booking service makes the decision</tspan></text>
+<text x="90" y="810" class="body" text-anchor="start"><tspan x="90" dy="0">Verify the identity and permitted operation.</tspan><tspan x="90" dy="33">Check the caller’s relationship to this traveler.</tspan><tspan x="90" dy="33">Check approval for this booking’s actual details.</tspan><tspan x="90" dy="33">Refuse when the required authority is absent.</tspan></text>
+<rect x="870" y="725" width="390" height="215" rx="8" fill="#f0e7d4"/>
+<text x="1065" y="767" class="label" text-anchor="middle"><tspan x="1065" dy="0">Business records</tspan></text>
+<text x="1065" y="810" class="small" text-anchor="middle"><tspan x="1065" dy="0">Traveler access</tspan><tspan x="1065" dy="33">Approved hotel and dates</tspan><tspan x="1065" dy="33">Approved amount</tspan><tspan x="1065" dy="33">Current reservation state</tspan></text>
+<path d="M870 827 H760" fill="none" stroke="#53606c" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M410 940 V990" fill="none" stroke="#53606c" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="60" y="990" width="1200" height="110" rx="8" fill="#e4ebe3"/>
+<text x="660" y="1032" class="label" text-anchor="middle"><tspan x="660" dy="0">Apply the permitted operation and record why it was allowed</tspan></text>
+<text x="660" y="1071" class="small" text-anchor="middle"><tspan x="660" dy="0">Requester · acting workload · operation · approval reference · outcome</tspan></text>
+<text x="870" y="594" class="body" text-anchor="start"><tspan x="870" dy="0">A sentence in the request</tspan><tspan x="870" dy="33">cannot supply a new identity</tspan><tspan x="870" dy="33">or an approval record.</tspan></text>
+</svg>

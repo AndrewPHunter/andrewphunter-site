@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="1230" viewBox="0 0 1320 1230" role="img" aria-labelledby="title desc"><title id="title">Delayed work needs an explicit authority contract</title><desc id="desc">A durable work item retains the accepted reservation, requester and approval. Execution either needs valid user delegation or scoped service authority for an accepted obligation. Missing delegation stops or hands off; a changed proposal requires a new authorization decision.</desc><rect width="1320" height="1230" fill="#fafaf5"/>
+<style>text{font-family:Arial,Helvetica,sans-serif;fill:#0e1524}.heading{font-family:Georgia,serif;font-size:40px}.label{font-size:26px;font-weight:600}.body{font-size:24px}.small{font-size:22px;fill:#53606c}.kicker{font-family:monospace;font-size:19px;letter-spacing:2px;fill:#a57c2e}.risk{font-size:24px;fill:#943f36}</style><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#53606c" stroke-width="1.5"/></marker></defs>
+<text x="50" y="48" class="kicker" text-anchor="start"><tspan x="50" dy="0">AGENTS IN PRODUCTION · PART VI</tspan></text>
+<text x="50" y="108" class="heading" text-anchor="start"><tspan x="50" dy="0">The work continues after the requester leaves</tspan></text>
+<rect x="220" y="165" width="880" height="110" rx="8" fill="#f0e7d4"/>
+<text x="660" y="207" class="label" text-anchor="middle"><tspan x="660" dy="0">Accepted work, retained outside the conversation</tspan></text>
+<text x="660" y="246" class="small" text-anchor="middle"><tspan x="660" dy="0">Reservation details · requester · approval · operation identity</tspan></text>
+<path d="M660 275 V320" fill="none" stroke="#53606c" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="330" y="320" width="660" height="80" rx="8" fill="#e4ebe3"/>
+<text x="660" y="370" class="label" text-anchor="middle"><tspan x="660" dy="0">Delay, retry, or a different worker</tspan></text>
+<path d="M660 400 V450" fill="none" stroke="#53606c" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="660" y="486" class="label" text-anchor="middle"><tspan x="660" dy="0">Which authority contract did the workflow accept?</tspan></text>
+<path d="M660 510 V540 H350 V585" fill="none" stroke="#53606c" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M660 540 H970 V585" fill="none" stroke="#53606c" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="50" y="585" width="600" height="150" rx="8" fill="#e4ebe3"/>
+<text x="350" y="628" class="label" text-anchor="middle"><tspan x="350" dy="0">Execution requires user delegation</tspan></text>
+<text x="350" y="669" class="small" text-anchor="middle"><tspan x="350" dy="0">Obtain valid delegated access.</tspan><tspan x="350" dy="33">If unavailable, stop, renew access, or hand off.</tspan></text>
+<rect x="680" y="585" width="590" height="150" rx="8" fill="#e4ebe3"/>
+<text x="975" y="628" class="label" text-anchor="middle"><tspan x="975" dy="0">Service accepted an obligation</tspan></text>
+<text x="975" y="669" class="small" text-anchor="middle"><tspan x="975" dy="0">Use the worker’s scoped service authority.</tspan><tspan x="975" dy="33">Retain who requested the accepted work.</tspan></text>
+<path d="M350 735 V800" fill="none" stroke="#53606c" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M975 735 V800" fill="none" stroke="#53606c" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="50" y="800" width="600" height="105" rx="8" fill="#f0e7d4"/>
+<text x="350" y="841" class="label" text-anchor="middle"><tspan x="350" dy="0">Proceed only with valid delegation</tspan></text>
+<text x="350" y="879" class="small" text-anchor="middle"><tspan x="350" dy="0">A refusal does not grant service authority.</tspan></text>
+<rect x="680" y="800" width="590" height="105" rx="8" fill="#f0e7d4"/>
+<text x="975" y="841" class="label" text-anchor="middle"><tspan x="975" dy="0">Complete the accepted reservation</tspan></text>
+<text x="975" y="879" class="small" text-anchor="middle"><tspan x="975" dy="0">Service authority stays within that obligation.</tspan></text>
+<path d="M350 905 V945 H660 V985" fill="none" stroke="#53606c" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M975 905 V945 H660" fill="none" stroke="#53606c" stroke-width="2.5"/>
+<rect x="170" y="985" width="980" height="135" rx="8" fill="#e4ebe3"/>
+<text x="660" y="1029" class="label" text-anchor="middle"><tspan x="660" dy="0">If inference proposes a different hotel or amount…</tspan></text>
+<text x="660" y="1070" class="body" text-anchor="middle"><tspan x="660" dy="0">Treat it as a new proposal.</tspan><tspan x="660" dy="33">Apply the authorization and approval rules to the changed work.</tspan></text>
+<text x="660" y="1187" class="small" text-anchor="middle"><tspan x="660" dy="0">Continuation preserves accepted authority; replanning cannot silently expand it.</tspan></text>
+</svg>
