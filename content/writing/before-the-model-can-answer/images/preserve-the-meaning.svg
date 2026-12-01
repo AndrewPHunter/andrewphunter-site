@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="1110" viewBox="0 0 1320 1110" role="img" aria-labelledby="title desc"><title id="title">Preserve what makes a passage meaningful</title><desc id="desc">An invented UK travel policy lists London at 180 GBP per night including tax for standard rooms, with prior approval required above the limit. A bare row loses these conditions. A prepared passage carries them with the source identity and version.</desc><rect width="1320" height="1110" fill="#fafaf5"/>
+<style>text{font-family:Arial,Helvetica,sans-serif;fill:#0e1524}.heading{font-family:Georgia,serif;font-size:40px}.label{font-size:26px;font-weight:600}.body{font-size:24px}.small{font-size:22px;fill:#53606c}.kicker{font-family:monospace;font-size:19px;letter-spacing:2px;fill:#a57c2e}</style><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#53606c" stroke-width="1.5"/></marker></defs>
+<text x="50" y="48" class="kicker" text-anchor="start"><tspan x="50" dy="0">AGENTS IN PRODUCTION · PART IV</tspan></text>
+<text x="50" y="108" class="heading" text-anchor="start"><tspan x="50" dy="0">A search match still needs its meaning</tspan></text>
+<text x="50" y="155" class="body" text-anchor="start"><tspan x="50" dy="0">Illustrative policy · the numbers and rules below are invented.</tspan></text>
+<rect x="50" y="195" width="1220" height="330" rx="7" fill="#e4ebe3"/>
+<text x="80" y="236" class="label" text-anchor="start"><tspan x="80" dy="0">UK travel policy · Hotel limits · Version 7</tspan></text>
+<text x="80" y="278" class="body" text-anchor="start"><tspan x="80" dy="0">GBP per night, including tax · Standard rooms</tspan></text>
+<path d="M80 300 H1240" stroke="#aab8ae"/>
+<text x="80" y="339" class="label" text-anchor="start"><tspan x="80" dy="0">Location</tspan></text>
+<text x="730" y="339" class="label" text-anchor="start"><tspan x="730" dy="0">Nightly limit</tspan></text>
+<text x="80" y="382" class="body" text-anchor="start"><tspan x="80" dy="0">London</tspan></text>
+<text x="730" y="382" class="body" text-anchor="start"><tspan x="730" dy="0">180</tspan></text>
+<text x="80" y="422" class="body" text-anchor="start"><tspan x="80" dy="0">Other UK locations</tspan></text>
+<text x="730" y="422" class="body" text-anchor="start"><tspan x="730" dy="0">140</tspan></text>
+<text x="80" y="481" class="body" text-anchor="start"><tspan x="80" dy="0">Above the limit: manager approval required before booking.</tspan></text>
+<path d="M320 525 V600" fill="none" stroke="#53606c" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M900 525 V600" fill="none" stroke="#53606c" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="50" y="600" width="390" height="175" rx="7" fill="#f0e7d4"/>
+<text x="80" y="644" class="label" text-anchor="start"><tspan x="80" dy="0">Bare row</tspan></text>
+<text x="80" y="690" class="body" text-anchor="start"><tspan x="80" dy="0">London | 180</tspan></text>
+<text x="80" y="737" class="small" text-anchor="start"><tspan x="80" dy="0">Matches the city. Loses the rule.</tspan></text>
+<rect x="490" y="600" width="780" height="405" rx="7" fill="#e4ebe3"/>
+<text x="520" y="644" class="label" text-anchor="start"><tspan x="520" dy="0">Prepared passage</tspan></text>
+<text x="520" y="691" class="body" text-anchor="start"><tspan x="520" dy="0">UK travel policy → Hotel limits</tspan><tspan x="520" dy="32">Standard rooms · GBP per night, including tax</tspan></text>
+<path d="M520 748 H1240" stroke="#aab8ae"/>
+<text x="520" y="790" class="label" text-anchor="start"><tspan x="520" dy="0">London | 180</tspan></text>
+<text x="520" y="839" class="body" text-anchor="start"><tspan x="520" dy="0">Above the limit: manager approval required</tspan><tspan x="520" dy="32">before booking.</tspan></text>
+<path d="M520 896 H1240" stroke="#aab8ae"/>
+<text x="520" y="936" class="small" text-anchor="start"><tspan x="520" dy="0">Source: UK travel policy · Version 7</tspan><tspan x="520" dy="32">Location: Hotel limits table + approval note</tspan></text>
+<text x="50" y="843" class="small" text-anchor="start"><tspan x="50" dy="0">Currency? Per night?</tspan><tspan x="50" dy="32">Which room type?</tspan><tspan x="50" dy="32">What if the cost is higher?</tspan></text>
+<text x="50" y="1065" class="body" text-anchor="start"><tspan x="50" dy="0">Carry the relationships the answer depends on, even when the rest of the document stays behind.</tspan></text>
+</svg>
