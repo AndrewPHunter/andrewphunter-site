@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="960" viewBox="0 0 1240 960" role="img" aria-labelledby="title desc"><title id="title">Repeat the operation, not the interpretation</title><desc id="desc">The actor retains C17 and its content. A lost response is recovered by repeating C17 unchanged. The case system returns the existing case.</desc><rect width="1240" height="960" fill="#fafaf5"/>
+<style>text{font-family:Arial,Helvetica,sans-serif;fill:#0e1524}.heading{font-family:Georgia,serif;font-size:40px}.label{font-size:25px;font-weight:600}.body{font-size:23px}.small{font-size:21px;fill:#53606c}.kicker{font-family:monospace;font-size:19px;letter-spacing:2px;fill:#a57c2e}</style><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#53606c" stroke-width="1.5"/></marker></defs>
+<text x="50" y="48" class="kicker" text-anchor="start"><tspan x="50" dy="0">AGENTS IN PRODUCTION · PART III</tspan></text>
+<text x="50" y="108" class="heading" text-anchor="start"><tspan x="50" dy="0">Repeat the operation, not the interpretation</tspan></text>
+<text x="50" y="153" class="body" text-anchor="start"><tspan x="50" dy="0">The service can finish its work before the actor learns that it did.</tspan></text>
+<rect x="50" y="195" width="240" height="65" rx="7" fill="#e4ebe3"/>
+<text x="170.0" y="237" class="label" text-anchor="middle"><tspan x="170.0" dy="0">Model</tspan></text>
+<rect x="390" y="195" width="320" height="65" rx="7" fill="#e4ebe3"/>
+<text x="550.0" y="237" class="label" text-anchor="middle"><tspan x="550.0" dy="0">Intake actor</tspan></text>
+<rect x="870" y="195" width="320" height="65" rx="7" fill="#e4ebe3"/>
+<text x="1030.0" y="237" class="label" text-anchor="middle"><tspan x="1030.0" dy="0">Case system</tspan></text>
+<path d="M170 260 V850" stroke="#b8c0bd" stroke-width="2" stroke-dasharray="5 7"/>
+<path d="M550 260 V850" stroke="#b8c0bd" stroke-width="2" stroke-dasharray="5 7"/>
+<path d="M1030 260 V850" stroke="#b8c0bd" stroke-width="2" stroke-dasharray="5 7"/>
+<path d="M170 312 H550" fill="none" stroke="#53606c" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="205" y="298" class="small" text-anchor="start"><tspan x="205" dy="0">Propose case content</tspan></text>
+<rect x="390" y="342" width="320" height="91" rx="7" fill="#f0e7d4"/>
+<text x="550" y="375" class="body" text-anchor="middle"><tspan x="550" dy="0">Retain operation C17</tspan><tspan x="550" dy="31">and accepted content</tspan></text>
+<path d="M550 475 H1030" fill="none" stroke="#53606c" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="593" y="460" class="small" text-anchor="start"><tspan x="593" dy="0">Send C17 + content</tspan></text>
+<rect x="860" y="500" width="340" height="91" rx="7" fill="#e4ebe3"/>
+<text x="1030" y="535" class="body" text-anchor="middle"><tspan x="1030" dy="0">Record case 482</tspan><tspan x="1030" dy="31">Associate it with C17</tspan></text>
+<path d="M1030 620 H600" fill="none" stroke="#a57c2e" stroke-width="2.5" stroke-dasharray="7 7"/>
+<path d="M590 611 L608 629 M608 611 L590 629" stroke="#a57c2e" stroke-width="3"/>
+<text x="720" y="608" class="small" text-anchor="start"><tspan x="720" dy="0">Response lost</tspan></text>
+<rect x="385" y="640" width="335" height="73" rx="7" fill="#f0e7d4"/>
+<text x="552" y="670" class="small" text-anchor="middle"><tspan x="552" dy="0">Code retries; no new inference</tspan><tspan x="552" dy="31">Same C17, same content</tspan></text>
+<path d="M550 750 H1030" fill="none" stroke="#53606c" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="650" y="736" class="small" text-anchor="start"><tspan x="650" dy="0">Repeat retained request</tspan></text>
+<path d="M1030 817 H550" fill="none" stroke="#53606c" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="640" y="803" class="small" text-anchor="start"><tspan x="640" dy="0">Return existing case 482</tspan></text>
+<text x="50" y="902" class="body" text-anchor="start"><tspan x="50" dy="0">A changed report is a new operation. A missing response is a delivery problem.</tspan></text>
+</svg>

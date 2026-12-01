@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="1000" viewBox="0 0 1320 1000" role="img" aria-labelledby="title desc"><title id="title">The actor chooses through inference and acts through tools</title><desc id="desc">The actor owns state, inference control and tool execution. Model inference runs in an external service. Allowed tools cross into independent case and notification systems, which own their effects.</desc><rect width="1320" height="1000" fill="#fafaf5"/>
+<style>text{font-family:Arial,Helvetica,sans-serif;fill:#0e1524}.heading{font-family:Georgia,serif;font-size:40px}.label{font-size:25px;font-weight:600}.body{font-size:23px}.small{font-size:21px;fill:#53606c}.kicker{font-family:monospace;font-size:19px;letter-spacing:2px;fill:#a57c2e}</style><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#53606c" stroke-width="1.5"/></marker></defs>
+<text x="50" y="48" class="kicker" text-anchor="start"><tspan x="50" dy="0">AGENTS IN PRODUCTION · PART III</tspan></text>
+<text x="50" y="108" class="heading" text-anchor="start"><tspan x="50" dy="0">The actor chooses. Tools cross the boundary.</tspan></text>
+<text x="50" y="151" class="body" text-anchor="start"><tspan x="50" dy="0">An illustrative intake actor; each remote service owns its own state.</tspan></text>
+<rect x="280" y="190" width="370" height="85" rx="7" fill="#f0e7d4" stroke="none" stroke-width="2"/>
+<text x="465" y="226" class="label" text-anchor="middle"><tspan x="465" dy="0">Model service</tspan></text>
+<text x="465" y="257" class="small" text-anchor="middle"><tspan x="465" dy="0">Runs the requested inference</tspan></text>
+<rect x="50" y="340" width="720" height="550" rx="7" fill="none" stroke="#a57c2e" stroke-width="2"/>
+<text x="80" y="382" class="kicker" text-anchor="start"><tspan x="80" dy="0">ACTOR · STATE, LOOP AND EXECUTION RULES</tspan></text>
+<rect x="85" y="425" width="265" height="140" rx="7" fill="#e4ebe3" stroke="none" stroke-width="2"/>
+<text x="217" y="465" class="label" text-anchor="middle"><tspan x="217" dy="0">Owned state</tspan></text>
+<text x="217" y="507" class="small" text-anchor="middle"><tspan x="217" dy="0">Conversation</tspan><tspan x="217" dy="31">Operations + budgets</tspan></text>
+<rect x="400" y="425" width="330" height="140" rx="7" fill="#e4ebe3" stroke="none" stroke-width="2"/>
+<text x="565" y="465" class="label" text-anchor="middle"><tspan x="565" dy="0">Inference step</tspan></text>
+<text x="565" y="507" class="small" text-anchor="middle"><tspan x="565" dy="0">Supply context and tools</tspan><tspan x="565" dy="31">Receive a proposal</tspan></text>
+<path d="M350 485 H400" fill="none" stroke="#53606c" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M565 425 V400 H800 V230 H650" fill="none" stroke="#53606c" stroke-width="2.5" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<text x="825" y="317" class="small" text-anchor="start"><tspan x="825" dy="0">Context / proposal</tspan></text>
+<rect x="400" y="625" width="330" height="110" rx="7" fill="#e4ebe3" stroke="none" stroke-width="2"/>
+<text x="565" y="665" class="label" text-anchor="middle"><tspan x="565" dy="0">Check the proposal</tspan></text>
+<text x="565" y="702" class="small" text-anchor="middle"><tspan x="565" dy="0">Scope, arguments, budget</tspan></text>
+<path d="M565 565 V625" fill="none" stroke="#53606c" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="400" y="790" width="330" height="65" rx="7" fill="#e4ebe3" stroke="none" stroke-width="2"/>
+<text x="565" y="830" class="label" text-anchor="middle"><tspan x="565" dy="0">Dispatch allowed tool</tspan></text>
+<path d="M565 735 V790" fill="none" stroke="#53606c" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M400 820 H365 V550 H350" fill="none" stroke="#53606c" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="100" y="695" class="small" text-anchor="start"><tspan x="100" dy="0">Record result</tspan><tspan x="100" dy="31">before another</tspan><tspan x="100" dy="31">inference</tspan></text>
+<rect x="980" y="580" width="290" height="115" rx="7" fill="#f0e7d4" stroke="none" stroke-width="2"/>
+<text x="1125" y="623" class="label" text-anchor="middle"><tspan x="1125" dy="0">Case service</tspan></text>
+<text x="1125" y="661" class="small" text-anchor="middle"><tspan x="1125" dy="0">Owns case records</tspan></text>
+<rect x="980" y="775" width="290" height="115" rx="7" fill="#f0e7d4" stroke="none" stroke-width="2"/>
+<text x="1125" y="817" class="label" text-anchor="middle"><tspan x="1125" dy="0">Notification service</tspan></text>
+<text x="1125" y="855" class="small" text-anchor="middle"><tspan x="1125" dy="0">Owns message delivery</tspan></text>
+<path d="M730 810 H855 V640 H980" fill="none" stroke="#53606c" stroke-width="2.5" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<text x="800" y="615" class="small" text-anchor="start"><tspan x="800" dy="0">create_case</tspan></text>
+<path d="M730 835 H980" fill="none" stroke="#53606c" stroke-width="2.5" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<text x="800" y="871" class="small" text-anchor="start"><tspan x="800" dy="0">send_receipt</tspan></text>
+<text x="50" y="947" class="body" text-anchor="start"><tspan x="50" dy="0">The actor owns the request. Each service owns its effects and confirms its own result.</tspan></text>
+</svg>
