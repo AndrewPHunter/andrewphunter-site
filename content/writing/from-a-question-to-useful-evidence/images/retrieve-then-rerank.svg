@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="1050" viewBox="0 0 1320 1050" role="img" aria-labelledby="title desc"><title id="title">Retrieval compares representations; reranking reads pairs</title><desc id="desc">Embedding retrieval prepares passage vectors ahead of time and compares them with a query vector. Reranking processes each shortlisted passage together with the question to score that specific pair.</desc><rect width="1320" height="1050" fill="#fafaf5"/>
+<style>text{font-family:Arial,Helvetica,sans-serif;fill:#0e1524}.heading{font-family:Georgia,serif;font-size:40px}.label{font-size:26px;font-weight:600}.body{font-size:24px}.small{font-size:22px;fill:#53606c}.kicker{font-family:monospace;font-size:19px;letter-spacing:2px;fill:#a57c2e}</style><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#53606c" stroke-width="1.5"/></marker></defs>
+<text x="50" y="48" class="kicker" text-anchor="start"><tspan x="50" dy="0">AGENTS IN PRODUCTION · PART V</tspan></text>
+<text x="50" y="108" class="heading" text-anchor="start"><tspan x="50" dy="0">Why read the shortlist again?</tspan></text>
+<rect x="50" y="155" width="600" height="825" rx="8" fill="#e4ebe3"/>
+<rect x="670" y="155" width="600" height="825" rx="8" fill="#f0e7d4"/>
+<text x="80" y="200" class="kicker" text-anchor="start"><tspan x="80" dy="0">RETRIEVE</tspan></text>
+<text x="700" y="200" class="kicker" text-anchor="start"><tspan x="700" dy="0">RERANK</tspan></text>
+<text x="80" y="250" class="label" text-anchor="start"><tspan x="80" dy="0">Prepare passage vectors once</tspan></text>
+<rect x="80" y="280" width="540" height="115" rx="8" fill="#fafaf5"/>
+<text x="105" y="319" class="body" text-anchor="start"><tspan x="105" dy="0">Hotel approval rule → vector</tspan><tspan x="105" dy="33">Expense instructions → vector</tspan><tspan x="105" dy="33">Travel guide → vector</tspan></text>
+<path d="M350 395 V455" fill="none" stroke="#53606c" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="80" y="455" width="540" height="120" rx="8" fill="#fafaf5"/>
+<text x="105" y="495" class="label" text-anchor="start"><tspan x="105" dy="0">At query time</tspan></text>
+<text x="105" y="533" class="body" text-anchor="start"><tspan x="105" dy="0">Question → compatible query vector</tspan></text>
+<path d="M350 575 V635" fill="none" stroke="#53606c" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="80" y="635" width="540" height="115" rx="8" fill="#fafaf5"/>
+<text x="350" y="676" class="label" text-anchor="middle"><tspan x="350" dy="0">Compare vector directions</tspan></text>
+<text x="350" y="716" class="small" text-anchor="middle"><tspan x="350" dy="0">Find nearby passage representations</tspan></text>
+<path d="M350 750 V800" fill="none" stroke="#53606c" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="80" y="840" class="body" text-anchor="start"><tspan x="80" dy="0">A quick route to candidates</tspan><tspan x="80" dy="33">without processing every passage</tspan><tspan x="80" dy="33">through the model for each question.</tspan></text>
+<text x="700" y="250" class="label" text-anchor="start"><tspan x="700" dy="0">Read each pair for this question</tspan></text>
+<rect x="700" y="280" width="540" height="150" rx="8" fill="#fafaf5"/>
+<text x="725" y="320" class="label" text-anchor="start"><tspan x="725" dy="0">Question</tspan></text>
+<text x="725" y="357" class="body" text-anchor="start"><tspan x="725" dy="0">“Permission to book a London hotel</tspan><tspan x="725" dy="33">above the nightly limit?”</tspan></text>
+<path d="M970 430 V480" fill="none" stroke="#53606c" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="700" y="480" width="540" height="150" rx="8" fill="#fafaf5"/>
+<text x="725" y="520" class="label" text-anchor="start"><tspan x="725" dy="0">+ One shortlisted passage</tspan></text>
+<text x="725" y="557" class="body" text-anchor="start"><tspan x="725" dy="0">“Manager authorization is required</tspan><tspan x="725" dy="33">before booking above the allowance.”</tspan></text>
+<path d="M970 630 V675" fill="none" stroke="#53606c" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="700" y="675" width="540" height="100" rx="8" fill="#fafaf5"/>
+<text x="970" y="716" class="label" text-anchor="middle"><tspan x="970" dy="0">Cross-encoder → relevance score</tspan></text>
+<text x="970" y="753" class="small" text-anchor="middle"><tspan x="970" dy="0">Question and passage processed together</tspan></text>
+<text x="700" y="840" class="body" text-anchor="start"><tspan x="700" dy="0">Repeat for each shortlisted passage.</tspan><tspan x="700" dy="33">Reorder by the new scores.</tspan><tspan x="700" dy="33">A missing candidate cannot be promoted.</tspan></text>
+<text x="50" y="1023" class="body" text-anchor="start"><tspan x="50" dy="0">Spend the additional model work on candidates worth examining.</tspan></text>
+</svg>

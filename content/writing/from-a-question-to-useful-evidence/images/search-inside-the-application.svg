@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="1320" viewBox="0 0 1320 1320" role="img" aria-labelledby="title desc"><title id="title">The search engine inside the application</title><desc id="desc">A London hotel question searches eligible passages through keyword and semantic routes. Ranked candidates are fused, optionally reranked, and assembled with source context before the actor requests an answer.</desc><rect width="1320" height="1320" fill="#fafaf5"/>
+<style>text{font-family:Arial,Helvetica,sans-serif;fill:#0e1524}.heading{font-family:Georgia,serif;font-size:40px}.label{font-size:26px;font-weight:600}.body{font-size:24px}.small{font-size:22px;fill:#53606c}.kicker{font-family:monospace;font-size:19px;letter-spacing:2px;fill:#a57c2e}</style><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#53606c" stroke-width="1.5"/></marker></defs>
+<text x="50" y="48" class="kicker" text-anchor="start"><tspan x="50" dy="0">AGENTS IN PRODUCTION · PART V</tspan></text>
+<text x="50" y="108" class="heading" text-anchor="start"><tspan x="50" dy="0">A familiar search pipeline, inside our application</tspan></text>
+<rect x="110" y="155" width="1100" height="100" rx="8" fill="#f0e7d4"/>
+<text x="660" y="195" class="label" text-anchor="middle"><tspan x="660" dy="0">“Do I need permission to book a London hotel</tspan></text>
+<text x="660" y="230" class="label" text-anchor="middle"><tspan x="660" dy="0">above the nightly limit?”</tspan></text>
+<path d="M660 255 V300" fill="none" stroke="#53606c" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="250" y="300" width="820" height="90" rx="8" fill="#e4ebe3"/>
+<text x="660" y="338" class="label" text-anchor="middle"><tspan x="660" dy="0">Search applicable policy passages</tspan></text>
+<text x="660" y="372" class="small" text-anchor="middle"><tspan x="660" dy="0">Policy identity · effective date · caller access</tspan></text>
+<path d="M660 390 V425 H350 V465" fill="none" stroke="#53606c" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M660 425 H970 V465" fill="none" stroke="#53606c" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="50" y="465" width="600" height="145" rx="8" fill="#e4ebe3"/>
+<rect x="670" y="465" width="600" height="145" rx="8" fill="#e4ebe3"/>
+<text x="350" y="507" class="label" text-anchor="middle"><tspan x="350" dy="0">Match the words</tspan></text>
+<text x="350" y="546" class="body" text-anchor="middle"><tspan x="350" dy="0">Inverted index + BM25</tspan><tspan x="350" dy="33">Rank the matching passages</tspan></text>
+<text x="970" y="507" class="label" text-anchor="middle"><tspan x="970" dy="0">Match the meaning</tspan></text>
+<text x="970" y="546" class="body" text-anchor="middle"><tspan x="970" dy="0">Query embedding + nearest neighbors</tspan><tspan x="970" dy="33">Rank by semantic similarity</tspan></text>
+<path d="M350 610 V650" fill="none" stroke="#53606c" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M970 610 V650" fill="none" stroke="#53606c" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="50" y="650" width="600" height="120" rx="8" fill="#f0e7d4"/>
+<rect x="670" y="650" width="600" height="120" rx="8" fill="#f0e7d4"/>
+<text x="80" y="687" class="small" text-anchor="start"><tspan x="80" dy="0">Illustrative keyword ranking</tspan></text>
+<text x="80" y="725" class="body" text-anchor="start"><tspan x="80" dy="0">1. Travel guide</tspan><tspan x="80" dy="33">2. Hotel approval rule</tspan></text>
+<text x="700" y="687" class="small" text-anchor="start"><tspan x="700" dy="0">Illustrative semantic ranking</tspan></text>
+<text x="700" y="725" class="body" text-anchor="start"><tspan x="700" dy="0">1. Expense-claim instructions</tspan><tspan x="700" dy="33">2. Hotel approval rule</tspan></text>
+<path d="M350 770 V805 H660 V840" fill="none" stroke="#53606c" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M970 770 V805 H660" fill="none" stroke="#53606c" stroke-width="2.5"/>
+<rect x="250" y="840" width="820" height="90" rx="8" fill="#e4ebe3"/>
+<text x="660" y="877" class="label" text-anchor="middle"><tspan x="660" dy="0">Fuse rankings into one shortlist</tspan></text>
+<text x="660" y="911" class="small" text-anchor="middle"><tspan x="660" dy="0">Combine positions without adding incompatible raw scores</tspan></text>
+<path d="M660 930 V975" fill="none" stroke="#53606c" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="250" y="975" width="820" height="90" rx="8" fill="#e4ebe3"/>
+<text x="660" y="1012" class="label" text-anchor="middle"><tspan x="660" dy="0">Rerank when a closer reading is worth the cost</tspan></text>
+<text x="660" y="1046" class="small" text-anchor="middle"><tspan x="660" dy="0">Process the question with each shortlisted passage</tspan></text>
+<path d="M660 1065 V1110" fill="none" stroke="#53606c" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="250" y="1110" width="820" height="90" rx="8" fill="#f0e7d4"/>
+<text x="660" y="1147" class="label" text-anchor="middle"><tspan x="660" dy="0">Assemble the material the actor will use</tspan></text>
+<text x="660" y="1181" class="small" text-anchor="middle"><tspan x="660" dy="0">Selected rule + applicable conditions + source reference</tspan></text>
+<path d="M660 1200 V1245" fill="none" stroke="#53606c" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="660" y="1280" class="body" text-anchor="middle"><tspan x="660" dy="0">The actor supplies that context for answer generation.</tspan></text>
+</svg>
