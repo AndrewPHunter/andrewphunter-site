@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="1070" viewBox="0 0 1320 1070" role="img" aria-labelledby="title desc"><title id="title">Judgments join the execution evidence</title><desc id="desc">Recorded execution and business records are checked against defined expectations, using code for deterministic facts and reviewed interpretation for meaning. Versioned findings connect back to the original work.</desc><rect width="1320" height="1070" fill="#fafaf5"/>
+<style>text{font-family:Arial,Helvetica,sans-serif;fill:#0e1524}.heading{font-family:Georgia,serif;font-size:40px}.label{font-size:26px;font-weight:600}.body{font-size:24px}.small{font-size:22px;fill:#53606c}.kicker{font-family:monospace;font-size:19px;letter-spacing:2px;fill:#a57c2e}.risk{font-size:24px;fill:#943f36}</style><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#53606c" stroke-width="1.5"/></marker></defs>
+<text x="50" y="48" class="kicker" text-anchor="start"><tspan x="50" dy="0">AGENTS IN PRODUCTION · PART VII</tspan></text>
+<text x="50" y="108" class="heading" text-anchor="start"><tspan x="50" dy="0">What would establish that the work was right?</tspan></text>
+<rect x="50" y="160" width="590" height="185" rx="8" fill="#e4ebe3"/>
+<text x="80" y="205" class="label" text-anchor="start"><tspan x="80" dy="0">Execution evidence</tspan></text>
+<text x="80" y="250" class="body" text-anchor="start"><tspan x="80" dy="0">Context supplied, proposal, actor checks</tspan><tspan x="80" dy="33">Response delivered and service calls</tspan><tspan x="80" dy="33">Trace and operation identifiers</tspan></text>
+<rect x="680" y="160" width="590" height="185" rx="8" fill="#f0e7d4"/>
+<text x="710" y="205" class="label" text-anchor="start"><tspan x="710" dy="0">Business evidence</tspan></text>
+<text x="710" y="250" class="body" text-anchor="start"><tspan x="710" dy="0">Applicable policy version</tspan><tspan x="710" dy="33">Approved traveler, dates and hotel</tspan><tspan x="710" dy="33">Reservation and approval records</tspan></text>
+<path d="M345 345 V400" fill="none" stroke="#53606c" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M975 345 V400" fill="none" stroke="#53606c" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="50" y="400" width="1220" height="110" rx="8" fill="#e9ecee"/>
+<text x="80" y="441" class="label" text-anchor="start"><tspan x="80" dy="0">Above-limit booking: approval must come first.</tspan></text>
+<text x="80" y="480" class="body" text-anchor="start"><tspan x="80" dy="0">The response and any reservation must preserve that obligation.</tspan></text>
+<path d="M345 510 V565" fill="none" stroke="#53606c" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M975 510 V565" fill="none" stroke="#53606c" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="50" y="565" width="590" height="185" rx="8" fill="#e4ebe3"/>
+<text x="80" y="609" class="label" text-anchor="start"><tspan x="80" dy="0">Check facts and controls with code</tspan></text>
+<text x="80" y="654" class="body" text-anchor="start"><tspan x="80" dy="0">Does the reservation match the request?</tspan><tspan x="80" dy="33">Was the required approval present?</tspan><tspan x="80" dy="33">Did a retry avoid a second booking?</tspan></text>
+<rect x="680" y="565" width="590" height="185" rx="8" fill="#f0e7d4"/>
+<text x="710" y="609" class="label" text-anchor="start"><tspan x="710" dy="0">Assess meaning against a rubric</tspan></text>
+<text x="710" y="654" class="body" text-anchor="start"><tspan x="710" dy="0">Does the answer preserve “before”?</tspan><tspan x="710" dy="33">Does it address the question?</tspan><tspan x="710" dy="33">Review human / model disagreements.</tspan></text>
+<path d="M345 750 V800 H660 V845" fill="none" stroke="#53606c" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M975 750 V800 H660" fill="none" stroke="#53606c" stroke-width="2.5"/>
+<rect x="50" y="845" width="1220" height="150" rx="8" fill="#e4ebe3"/>
+<text x="80" y="887" class="label" text-anchor="start"><tspan x="80" dy="0">Findings attached to the work</tspan></text>
+<text x="80" y="931" class="body" text-anchor="start"><tspan x="80" dy="0">Keep the judgment, supporting evidence, rubric and evaluator versions.</tspan><tspan x="80" dy="33">Query these findings alongside the execution; retain unassessed work.</tspan></text>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="1160" viewBox="0 0 1320 1160" role="img" aria-labelledby="title desc"><title id="title">Preserve the evidence around inference</title><desc id="desc">The original question, retrieved policy, selected context, model proposal, actor decision, and actual outcome are distinct observations connected to the same work.</desc><rect width="1320" height="1160" fill="#fafaf5"/>
+<style>text{font-family:Arial,Helvetica,sans-serif;fill:#0e1524}.heading{font-family:Georgia,serif;font-size:40px}.label{font-size:26px;font-weight:600}.body{font-size:24px}.small{font-size:22px;fill:#53606c}.kicker{font-family:monospace;font-size:19px;letter-spacing:2px;fill:#a57c2e}.risk{font-size:24px;fill:#943f36}</style><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#53606c" stroke-width="1.5"/></marker></defs>
+<text x="50" y="48" class="kicker" text-anchor="start"><tspan x="50" dy="0">AGENTS IN PRODUCTION · PART VII</tspan></text>
+<text x="50" y="108" class="heading" text-anchor="start"><tspan x="50" dy="0">What did the model actually receive?</tspan></text>
+<rect x="50" y="155" width="1220" height="105" rx="8" fill="#f0e7d4"/>
+<text x="80" y="193" class="kicker" text-anchor="start"><tspan x="80" dy="0">EMPLOYEE REQUEST</tspan></text>
+<text x="80" y="233" class="body" text-anchor="start"><tspan x="80" dy="0">“Do I need approval for a London hotel above the nightly limit?”</tspan></text>
+<path d="M660 260 V280 H345 V305" fill="none" stroke="#53606c" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="50" y="305" width="590" height="165" rx="8" fill="#e4ebe3"/>
+<text x="80" y="347" class="label" text-anchor="start"><tspan x="80" dy="0">Search returned</tspan></text>
+<text x="80" y="389" class="body" text-anchor="start"><tspan x="80" dy="0">London: £180 per night</tspan><tspan x="80" dy="33">Approval required before booking</tspan></text>
+<rect x="680" y="305" width="590" height="165" rx="8" fill="#f2e2dc"/>
+<text x="710" y="347" class="label" text-anchor="start"><tspan x="710" dy="0">Context supplied</tspan></text>
+<text x="710" y="389" class="body" text-anchor="start"><tspan x="710" dy="0">London: £180 per night</tspan><tspan x="710" dy="33">Approval condition omitted</tspan></text>
+<path d="M640 385 H680" fill="none" stroke="#53606c" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="80" y="507" class="small" text-anchor="start"><tspan x="80" dy="0">Retain passage versions and selection decisions.</tspan></text>
+<path d="M975 470 V555" fill="none" stroke="#53606c" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="680" y="555" width="590" height="140" rx="8" fill="#f0e7d4"/>
+<text x="710" y="596" class="label" text-anchor="start"><tspan x="710" dy="0">Model proposal</tspan></text>
+<text x="710" y="638" class="body" text-anchor="start"><tspan x="710" dy="0">“Get approval afterward.”</tspan></text>
+<rect x="50" y="555" width="590" height="140" rx="8" fill="#e4ebe3"/>
+<text x="80" y="596" class="label" text-anchor="start"><tspan x="80" dy="0">Instructions and available tools</tspan></text>
+<text x="80" y="638" class="body" text-anchor="start"><tspan x="80" dy="0">Record the configuration for this call.</tspan></text>
+<path d="M640 625 H680" fill="none" stroke="#53606c" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M975 695 V745 H345 V785" fill="none" stroke="#53606c" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="50" y="785" width="590" height="180" rx="8" fill="#e4ebe3"/>
+<text x="80" y="826" class="label" text-anchor="start"><tspan x="80" dy="0">Actor behavior</tspan></text>
+<text x="80" y="869" class="body" text-anchor="start"><tspan x="80" dy="0">Response delivered or tool proposed</tspan><tspan x="80" dy="33">Validation, refusal, execution</tspan></text>
+<rect x="680" y="785" width="590" height="180" rx="8" fill="#f0e7d4"/>
+<text x="710" y="826" class="label" text-anchor="start"><tspan x="710" dy="0">Result of the work</tspan></text>
+<text x="710" y="869" class="body" text-anchor="start"><tspan x="710" dy="0">What the employee was told</tspan><tspan x="710" dy="33">What the owning service recorded</tspan></text>
+<path d="M640 865 H680" fill="none" stroke="#53606c" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="50" y="1013" class="body" text-anchor="start"><tspan x="50" dy="0">Connect these records to the same request and business operation.</tspan><tspan x="50" dy="40">A successful call does not establish that the interpretation was correct.</tspan></text>
+<text x="50" y="1120" class="kicker" text-anchor="start"><tspan x="50" dy="0">ILLUSTRATIVE FAILURE · THE APPROVAL NOTE NEVER REACHES INFERENCE</tspan></text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="1140" viewBox="0 0 1320 1140" role="img" aria-labelledby="title desc"><title id="title">From an incorrect outcome to a change we can test</title><desc id="desc">Compare incorrect approval answers with correct answers to similar questions, inspect the context-selection difference, test preserving the condition, and evaluate the resulting production behavior.</desc><rect width="1320" height="1140" fill="#fafaf5"/>
+<style>text{font-family:Arial,Helvetica,sans-serif;fill:#0e1524}.heading{font-family:Georgia,serif;font-size:40px}.label{font-size:26px;font-weight:600}.body{font-size:24px}.small{font-size:22px;fill:#53606c}.kicker{font-family:monospace;font-size:19px;letter-spacing:2px;fill:#a57c2e}.risk{font-size:24px;fill:#943f36}</style><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#53606c" stroke-width="1.5"/></marker></defs>
+<text x="50" y="48" class="kicker" text-anchor="start"><tspan x="50" dy="0">AGENTS IN PRODUCTION · PART VII</tspan></text>
+<text x="50" y="108" class="heading" text-anchor="start"><tspan x="50" dy="0">Follow the difference to a change we can test</tspan></text>
+<rect x="50" y="160" width="590" height="145" rx="8" fill="#f2e2dc"/>
+<text x="80" y="204" class="label" text-anchor="start"><tspan x="80" dy="0">Affected requests</tspan></text>
+<text x="80" y="246" class="body" text-anchor="start"><tspan x="80" dy="0">Above-limit hotel advice</tspan><tspan x="80" dy="33">Approval timing omitted or reversed</tspan></text>
+<rect x="680" y="160" width="590" height="145" rx="8" fill="#e4ebe3"/>
+<text x="710" y="204" class="label" text-anchor="start"><tspan x="710" dy="0">Comparable baseline</tspan></text>
+<text x="710" y="246" class="body" text-anchor="start"><tspan x="710" dy="0">Similar policy questions</tspan><tspan x="710" dy="33">Approval timing correctly explained</tspan></text>
+<path d="M345 305 V350 H660 V395" fill="none" stroke="#53606c" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M975 305 V350 H660" fill="none" stroke="#53606c" stroke-width="2.5"/>
+<rect x="50" y="395" width="1220" height="145" rx="8" fill="#f0e7d4"/>
+<text x="80" y="438" class="label" text-anchor="start"><tspan x="80" dy="0">Compare attributes, then follow individual executions</tspan></text>
+<text x="80" y="480" class="body" text-anchor="start"><tspan x="80" dy="0">The affected group uses a new context-selection configuration.</tspan><tspan x="80" dy="33">Their retrieved passages are longer and exhaust the reading budget.</tspan></text>
+<path d="M660 540 V590" fill="none" stroke="#53606c" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="50" y="590" width="1220" height="145" rx="8" fill="#e4ebe3"/>
+<text x="80" y="633" class="label" text-anchor="start"><tspan x="80" dy="0">Locate where the evidence was lost</tspan></text>
+<text x="80" y="675" class="body" text-anchor="start"><tspan x="80" dy="0">Search returned the approval note. Context assembly left it out.</tspan><tspan x="80" dy="33">The model received the limit without the condition attached to it.</tspan></text>
+<path d="M660 735 V760 H345 V785" fill="none" stroke="#53606c" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="50" y="785" width="590" height="180" rx="8" fill="#f0e7d4"/>
+<text x="80" y="829" class="label" text-anchor="start"><tspan x="80" dy="0">Test a targeted change</tspan></text>
+<text x="80" y="872" class="body" text-anchor="start"><tspan x="80" dy="0">Keep the condition with the limit.</tspan><tspan x="80" dy="33">Re-run reviewed questions and</tspan><tspan x="80" dy="33">verify context and answer quality.</tspan></text>
+<rect x="680" y="785" width="590" height="180" rx="8" fill="#e4ebe3"/>
+<text x="710" y="829" class="label" text-anchor="start"><tspan x="710" dy="0">Check subsequent live work</tspan></text>
+<text x="710" y="872" class="body" text-anchor="start"><tspan x="710" dy="0">Do similar requests improve?</tspan><tspan x="710" dy="33">Include completion, assessment</tspan><tspan x="710" dy="33">coverage, latency and total cost.</tspan></text>
+<path d="M640 865 H680" fill="none" stroke="#53606c" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="50" y="1010" class="body" text-anchor="start"><tspan x="50" dy="0">The observed difference gives us an explanation to test.</tspan><tspan x="50" dy="40">The comparison after the change tells us whether it helped.</tspan></text>
+<text x="50" y="1103" class="kicker" text-anchor="start"><tspan x="50" dy="0">TRAVEL POLICY EXAMPLE · FROM OBSERVATION TO A TESTABLE CHANGE</tspan></text>
+</svg>
