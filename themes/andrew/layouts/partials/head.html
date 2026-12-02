@@ -64,7 +64,16 @@
   {{ $ogImage = $social.Permalink }}
 {{ end }}
 {{ $ogAlt := "Andrew Hunter — Systems architect & builder. A brass lamp lights an open notebook on a writing desk at night." }}
-{{ with .Params.image }}{{ $ogImage = absURL . }}{{ $ogAlt = $ogTitle }}{{ end }}
+{{ $customImage := .Params.image }}
+{{/* Articles inherit their series artwork unless they provide their own. */}}
+{{ if not $customImage }}
+  {{ range .GetTerms "series" }}
+    {{ if and (not $customImage) .Params.image }}
+      {{ $customImage = .Params.image }}
+    {{ end }}
+  {{ end }}
+{{ end }}
+{{ with $customImage }}{{ $ogImage = absURL . }}{{ $ogAlt = $ogTitle }}{{ end }}
 <meta property="og:site_name" content="{{ .Site.Title }}">
 <meta property="og:title" content="{{ $ogTitle }}">
 <meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}">
@@ -72,7 +81,7 @@
 <meta property="og:description" content="{{ $ogDesc }}">
 <meta property="og:locale" content="en_US">
 <meta property="og:image" content="{{ $ogImage }}">
-{{ if not .Params.image }}
+{{ if not $customImage }}
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:type" content="image/jpeg">
