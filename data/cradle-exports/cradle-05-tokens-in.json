@@ -1,0 +1,15 @@
+{
+  "format": 1,
+  "source_article": "articles/05-tokens-in/index.md",
+  "revision": "35391adebca111a72005361ef593166ad864a8a6",
+  "files": {
+    "index.md": "e1e2d1a3c136b20d5021563495fd4555fa6a87f5eddeb0f98933bdb84b3a0b24",
+    "images/build-and-use.svg": "f685854b3c9d2743f17e2d7421499c1050c82513bd62c3187154411dc4ce7927",
+    "images/bytes-and-vocabulary.svg": "f0b73a1dfaaf0263a0e4dc8d373367a9c96ee6f99beea950592ce1fa0c57a64f",
+    "images/utf8-bit-layout.svg": "fc7c9435dfc6fa9e7cc9deec2e85edb4ced3d13a4248a99e3e092c215c5a4d5f",
+    "images/count-adjacent-pairs.svg": "8073eeb2d08c2de873ecbf095ec6fa5bd0890b5e414c294f33d5a228f10ea991",
+    "images/register-merge.svg": "64494c3ad594eb351110810039e48d825de775cb4c41cf513a437081836326dd",
+    "images/merge-cursor.svg": "ee13652b4ce29652e793854ff7c0045f4c67924d590b5509798191166b3e379d",
+    "images/four-merges.svg": "15a7f967062717f58a29ca0abc9843cd7bf69cf21d4c00ec7c05850af059ddcd"
+  }
+}
