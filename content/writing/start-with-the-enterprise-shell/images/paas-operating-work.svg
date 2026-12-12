@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1080" viewBox="0 0 1800 1080" role="img" aria-labelledby="title desc">
+<title id="title">PaaS: use a platform the provider operates</title><desc id="desc">Illustrative application flow with forward and return arrows. Blue denotes provider-operated machinery; amber denotes the work retained by our teams.</desc>
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L9 4.5 L0 9 Z" fill="#102c42"/></marker></defs>
+<rect width="1800" height="1080" fill="#f9f6ef"/>
+<text x="60" y="62" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#426071">AGENTIC SYSTEMS, OUTSIDE IN</text>
+<text x="60" y="125" font-family="Arial, sans-serif" font-size="42" font-weight="700" text-anchor="start" fill="#102c42">PaaS: use a platform the provider operates</text>
+<rect x="60" y="165" width="32" height="27" rx="4" fill="#f2dfb9" stroke="#aa7626" stroke-width="2.5"/>
+<text x="107" y="187" font-family="Arial, sans-serif" font-size="25" font-weight="400" text-anchor="start" fill="#102c42">Your teams operate</text>
+<rect x="430" y="165" width="32" height="27" rx="4" fill="#e8eef2" stroke="#678294" stroke-width="2.5"/>
+<text x="477" y="187" font-family="Arial, sans-serif" font-size="25" font-weight="400" text-anchor="start" fill="#102c42">Provider operates</text>
+<text x="60" y="256" font-family="Arial, sans-serif" font-size="28" font-weight="400" text-anchor="start" fill="#426071">One illustrative deployment. Follow the request, then follow the operating work.</text>
+<rect x="60" y="375" width="230" height="180" rx="14" fill="white" stroke="#102c42" stroke-width="2.5"/>
+<text x="175" y="447" font-family="Arial, sans-serif" font-size="34" font-weight="700" text-anchor="middle" fill="#102c42">Client</text>
+<text x="175" y="490" font-family="Arial, sans-serif" font-size="24" font-weight="400" text-anchor="middle" fill="#426071">Request / result</text>
+<rect x="360" y="375" width="240" height="180" rx="14" fill="#e8eef2" stroke="#678294" stroke-width="2.5"/>
+<text x="480" y="430" font-family="Arial, sans-serif" font-size="29" font-weight="700" text-anchor="middle" fill="#102c42">Managed</text>
+<text x="480" y="469" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="middle" fill="#102c42">application edge</text>
+<text x="480" y="511" font-family="Arial, sans-serif" font-size="24" font-weight="400" text-anchor="middle" fill="#426071">Routing · TLS</text>
+<rect x="680" y="310" width="470" height="310" rx="14" fill="#e8eef2" stroke="#678294" stroke-width="2.5"/>
+<text x="915" y="357" font-family="Arial, sans-serif" font-size="28" font-weight="700" text-anchor="middle" fill="#102c42">Managed application hosting</text>
+<text x="915" y="399" font-family="Arial, sans-serif" font-size="26" font-weight="400" text-anchor="middle" fill="#426071">Service compute &amp; platform</text>
+<rect x="710" y="436" width="410" height="150" rx="14" fill="#f2dfb9" stroke="#aa7626" stroke-width="2.5"/>
+<text x="915" y="484" font-family="Arial, sans-serif" font-size="29" font-weight="700" text-anchor="middle" fill="#102c42">Your application</text>
+<text x="915" y="526" font-family="Arial, sans-serif" font-size="26" font-weight="400" text-anchor="middle" fill="#102c42">Code · Dependencies</text>
+<text x="915" y="564" font-family="Arial, sans-serif" font-size="26" font-weight="400" text-anchor="middle" fill="#102c42">Configuration · Health</text>
+<rect x="1240" y="310" width="490" height="310" rx="14" fill="#e8eef2" stroke="#678294" stroke-width="2.5"/>
+<text x="1485" y="357" font-family="Arial, sans-serif" font-size="30" font-weight="700" text-anchor="middle" fill="#102c42">Managed database</text>
+<text x="1485" y="399" font-family="Arial, sans-serif" font-size="26" font-weight="400" text-anchor="middle" fill="#426071">Service engine &amp; platform</text>
+<rect x="1270" y="436" width="430" height="150" rx="14" fill="#f2dfb9" stroke="#aa7626" stroke-width="2.5"/>
+<text x="1485" y="484" font-family="Arial, sans-serif" font-size="29" font-weight="700" text-anchor="middle" fill="#102c42">Your data &amp; access</text>
+<text x="1485" y="526" font-family="Arial, sans-serif" font-size="25" font-weight="400" text-anchor="middle" fill="#102c42">Schema · Queries · Permissions</text>
+<text x="1485" y="564" font-family="Arial, sans-serif" font-size="25" font-weight="400" text-anchor="middle" fill="#102c42">Retention · Recovery settings</text>
+<line x1="290" y1="435" x2="360" y2="435" stroke="#102c42" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="360" y1="505" x2="290" y2="505" stroke="#102c42" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="600" y1="435" x2="680" y2="435" stroke="#102c42" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="680" y1="505" x2="600" y2="505" stroke="#102c42" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="1150" y1="435" x2="1240" y2="435" stroke="#102c42" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="1240" y1="505" x2="1150" y2="505" stroke="#102c42" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="480" y1="555" x2="480" y2="690" stroke="#678294" stroke-width="3"/>
+<line x1="915" y1="620" x2="915" y2="690" stroke="#678294" stroke-width="3"/>
+<line x1="1485" y1="620" x2="1485" y2="690" stroke="#678294" stroke-width="3"/>
+<rect x="360" y="690" width="1370" height="130" rx="14" fill="#e8eef2" stroke="#678294" stroke-width="2.5"/>
+<text x="1045" y="739" font-family="Arial, sans-serif" font-size="30" font-weight="700" text-anchor="middle" fill="#102c42">Provider infrastructure</text>
+<text x="1045" y="785" font-family="Arial, sans-serif" font-size="28" font-weight="400" text-anchor="middle" fill="#102c42">Physical compute · Storage · Physical networking · Virtualization</text>
+<rect x="60" y="880" width="1670" height="145" rx="14" fill="#f2dfb9" stroke="#aa7626" stroke-width="2.5"/>
+<text x="95" y="926" font-family="Arial, sans-serif" font-size="27" font-weight="700" text-anchor="start" fill="#102c42">WORK WE STILL OWN</text>
+<text x="95" y="969" font-family="Arial, sans-serif" font-size="27" font-weight="400" text-anchor="start" fill="#102c42">Application releases · Identity &amp; network configuration · Data correctness · Incident response</text>
+<text x="95" y="1006" font-family="Arial, sans-serif" font-size="27" font-weight="400" text-anchor="start" fill="#102c42">Service settings · End-to-end recovery tests · Cost and capacity decisions</text>
+</svg>
