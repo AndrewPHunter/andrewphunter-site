@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1080" viewBox="0 0 1500 1080" role="img" aria-labelledby="title desc">
+<title id="title">Agentic systems, outside in</title>
+<desc id="desc">The enterprise system contains execution and control, which contains the probabilistic core. Dotted telemetry lines from all three layers reach shared observability and evaluation below.</desc>
+<rect width="1500" height="1080" fill="#f9f6ef"/>
+<text x="60" y="58.0" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#426071">AGENTIC SYSTEMS, OUTSIDE IN</text>
+<text x="60" y="122.56" font-family="Arial, sans-serif" font-size="43" font-weight="700" fill="#102c42">Three layers of one application</text>
+<rect x="60" y="165" width="1380" height="660" rx="16" fill="#e8eef2" stroke="#102c42" stroke-width="3"/>
+<text x="95" y="226.28" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#102c42">ENTERPRISE SYSTEM</text>
+<text x="95" y="273.76" font-family="Arial, sans-serif" font-size="28" font-weight="400" fill="#102c42">Identity &amp; access · Interfaces · Delivery · Resilience &amp; recovery</text>
+<rect x="195" y="315" width="1185" height="450" rx="16" fill="#fffdf8" stroke="#102c42" stroke-width="3"/>
+<text x="235" y="376.28" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#102c42">EXECUTION &amp; CONTROL</text>
+<text x="235" y="422.84" font-family="Arial, sans-serif" font-size="27" font-weight="400" fill="#102c42">Actors · State · Coordination · Synchronous / asynchronous / batch</text>
+<text x="235" y="466.84" font-family="Arial, sans-serif" font-size="27" font-weight="400" fill="#102c42">Tools · Retries · Deadlines · Execution limits</text>
+<rect x="355" y="510" width="965" height="195" rx="16" fill="#f2dfb9" stroke="#aa7626" stroke-width="3"/>
+<text x="390" y="571.28" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#102c42">PROBABILISTIC CORE</text>
+<text x="390" y="617.84" font-family="Arial, sans-serif" font-size="27" font-weight="400" fill="#102c42">Context · Models · Classification · Prediction · Interpretation</text>
+<text x="390" y="662.92" font-family="Arial, sans-serif" font-size="26" font-weight="400" fill="#426071">A capability within the actor’s execution</text>
+<line x1="122" y1="295" x2="122" y2="898" stroke="#678294" stroke-width="3" stroke-dasharray="5 8"/>
+<line x1="270" y1="490" x2="270" y2="898" stroke="#678294" stroke-width="3" stroke-dasharray="5 8"/>
+<line x1="820" y1="705" x2="820" y2="898" stroke="#678294" stroke-width="3" stroke-dasharray="5 8"/>
+<path d="M122 898 H1300" fill="none" stroke="#678294" stroke-width="3"/>
+<path d="M750 898 V930" fill="none" stroke="#678294" stroke-width="3"/>
+<rect x="60" y="930" width="1380" height="115" rx="16" fill="#ffffff" stroke="#102c42" stroke-width="3"/>
+<text x="95" y="976.68" font-family="Arial, sans-serif" font-size="29" font-weight="700" fill="#102c42">OBSERVABILITY &amp; EVALUATION</text>
+<text x="95" y="1016.0" font-family="Arial, sans-serif" font-size="25" font-weight="400" fill="#102c42">Correlated traces · Metrics · Logs · Outcomes · Optional live evaluations</text>
+</svg>
