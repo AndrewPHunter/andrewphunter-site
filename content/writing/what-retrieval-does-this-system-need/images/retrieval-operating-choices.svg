@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2100" height="1270" viewBox="0 0 2100 1270" role="img" aria-labelledby="title desc">
+<title id="title">Own the stages that need the team’s expertise</title><desc id="desc">Three deployment arrangements use the same preparation and search stages. Managed preparation and search delegates both; custom preparation with managed search retains domain transformations; team-operated search retains infrastructure work as well. Source meaning and quality remain owned.</desc>
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L9 4.5 L0 9 Z" fill="#102c42"/></marker></defs>
+<rect width="2100" height="1270" fill="#f9f6ef"/>
+<text x="60" y="55" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#426071">AGENTIC SYSTEMS, OUTSIDE IN</text>
+<text x="60" y="115" font-family="Arial, sans-serif" font-size="40" font-weight="700" text-anchor="start" fill="#102c42">Own the stages that need the team’s expertise</text>
+<rect x="60" y="175" width="1980" height="150" rx="14" fill="#f2dfb9" stroke="#aa7626" stroke-width="2.5"/>
+<text x="1050.0" y="218" font-family="Arial, sans-serif" font-size="28" font-weight="700" text-anchor="middle" fill="#102c42">Always owned by the enterprise and application teams</text>
+<text x="1050.0" y="269" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Source meaning · Supported questions · Access and freshness requirements · Evidence of useful results</text>
+<text x="370" y="390" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="middle" fill="#102c42">Managed retrieval path</text>
+<rect x="60" y="440" width="620" height="175" rx="14" fill="#e8eef2" stroke="#678294" stroke-width="2.5"/>
+<text x="370.0" y="483" font-family="Arial, sans-serif" font-size="28" font-weight="700" text-anchor="middle" fill="#102c42">Prepare and publish</text>
+<text x="370.0" y="534" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Service ingestion and transformation</text>
+<text x="370.0" y="567" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Configure sources; inspect output</text>
+<line x1="370" y1="615" x2="370" y2="690" stroke="#102c42" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="60" y="690" width="620" height="175" rx="14" fill="#e8eef2" stroke="#678294" stroke-width="2.5"/>
+<text x="370.0" y="733" font-family="Arial, sans-serif" font-size="28" font-weight="700" text-anchor="middle" fill="#102c42">Index and retrieve</text>
+<text x="370.0" y="784" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Service-operated indexing and query</text>
+<text x="370.0" y="817" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Configure and evaluate retrieval</text>
+<text x="370" y="940" font-family="Arial, sans-serif" font-size="24" font-weight="400" text-anchor="middle" fill="#102c42">Start here without an existing search platform.</text>
+<text x="370" y="976" font-family="Arial, sans-serif" font-size="24" font-weight="400" text-anchor="middle" fill="#102c42">Standard sources and supplied controls</text>
+<text x="370" y="1012" font-family="Arial, sans-serif" font-size="24" font-weight="400" text-anchor="middle" fill="#102c42">must meet the application’s needs.</text>
+<text x="1050" y="390" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="middle" fill="#102c42">Custom preparation + managed search</text>
+<rect x="740" y="440" width="620" height="175" rx="14" fill="#f2dfb9" stroke="#aa7626" stroke-width="2.5"/>
+<text x="1050.0" y="483" font-family="Arial, sans-serif" font-size="28" font-weight="700" text-anchor="middle" fill="#102c42">Prepare and publish</text>
+<text x="1050.0" y="534" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Team-owned parsing and transformation</text>
+<text x="1050.0" y="567" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Publish passages with serving metadata</text>
+<line x1="1050" y1="615" x2="1050" y2="690" stroke="#102c42" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="740" y="690" width="620" height="175" rx="14" fill="#e8eef2" stroke="#678294" stroke-width="2.5"/>
+<text x="1050.0" y="733" font-family="Arial, sans-serif" font-size="28" font-weight="700" text-anchor="middle" fill="#102c42">Index and retrieve</text>
+<text x="1050.0" y="784" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Service-operated indexing and query</text>
+<text x="1050.0" y="817" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Preserve the prepared representation</text>
+<text x="1050" y="940" font-family="Arial, sans-serif" font-size="24" font-weight="400" text-anchor="middle" fill="#102c42">Choose when source structure needs custom work.</text>
+<text x="1050" y="976" font-family="Arial, sans-serif" font-size="24" font-weight="400" text-anchor="middle" fill="#102c42">Retain the managed search capability</text>
+<text x="1050" y="1012" font-family="Arial, sans-serif" font-size="24" font-weight="400" text-anchor="middle" fill="#102c42">if its controls and quality are sufficient.</text>
+<text x="1730" y="390" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="middle" fill="#102c42">Team-operated search platform</text>
+<rect x="1420" y="440" width="620" height="175" rx="14" fill="#f2dfb9" stroke="#aa7626" stroke-width="2.5"/>
+<text x="1730.0" y="483" font-family="Arial, sans-serif" font-size="28" font-weight="700" text-anchor="middle" fill="#102c42">Prepare and publish</text>
+<text x="1730.0" y="534" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Existing or custom data pipeline</text>
+<text x="1730.0" y="567" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Team operates publication and recovery</text>
+<line x1="1730" y1="615" x2="1730" y2="690" stroke="#102c42" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="1420" y="690" width="620" height="175" rx="14" fill="#f2dfb9" stroke="#aa7626" stroke-width="2.5"/>
+<text x="1730.0" y="733" font-family="Arial, sans-serif" font-size="28" font-weight="700" text-anchor="middle" fill="#102c42">Index and retrieve</text>
+<text x="1730.0" y="784" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Team operates engine and indexes</text>
+<text x="1730.0" y="817" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Capacity · Upgrades · Relevance · Recovery</text>
+<text x="1730" y="940" font-family="Arial, sans-serif" font-size="24" font-weight="400" text-anchor="middle" fill="#102c42">Reuse a capable existing platform, or justify</text>
+<text x="1730" y="976" font-family="Arial, sans-serif" font-size="24" font-weight="400" text-anchor="middle" fill="#102c42">new operating work through deployment</text>
+<text x="1730" y="1012" font-family="Arial, sans-serif" font-size="24" font-weight="400" text-anchor="middle" fill="#102c42">constraints or required search controls.</text>
+<rect x="60" y="1105" width="32" height="27" rx="4" fill="#e8eef2" stroke="#678294" stroke-width="2.5"/>
+<text x="110" y="1128" font-family="Arial, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#102c42">Provider operates the stage</text>
+<rect x="740" y="1105" width="32" height="27" rx="4" fill="#f2dfb9" stroke="#aa7626" stroke-width="2.5"/>
+<text x="790" y="1128" font-family="Arial, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#102c42">Our teams operate the stage</text>
+<text x="60" y="1210" font-family="Arial, sans-serif" font-size="29" font-weight="700" text-anchor="start" fill="#102c42">A custom parser does not require a self-hosted search engine.</text>
+</svg>
