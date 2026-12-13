@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2220" height="1350" viewBox="0 0 2220 1350" role="img" aria-labelledby="title desc">
+<title id="title">Select the task, then call the chosen provider</title><desc id="desc">Known task types determine the initial model route. Optional classification handles mixed inputs. The actor calls a provider adapter and receives results. Provider choices are alternatives, and shared observability covers execution and model outcomes.</desc>
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L9 4.5 L0 9 Z" fill="#102c42"/></marker></defs>
+<rect width="2220" height="1350" fill="#f9f6ef"/>
+<text x="60" y="55" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#426071">AGENTIC SYSTEMS, OUTSIDE IN</text>
+<text x="60" y="115" font-family="Arial, sans-serif" font-size="40" font-weight="700" text-anchor="start" fill="#102c42">Select the task, then call the chosen provider</text>
+<rect x="60" y="175" width="2100" height="130" rx="14" fill="#e8eef2" stroke="#678294" stroke-width="2.5"/>
+<text x="1110.0" y="218" font-family="Arial, sans-serif" font-size="28" font-weight="700" text-anchor="middle" fill="#102c42">Inherited enterprise shell</text>
+<text x="1110.0" y="269" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Workload identity · Approved connectivity · Delivery and recovery · Existing business and analytical interfaces</text>
+<rect x="60" y="490" width="420" height="230" rx="14" fill="#f2dfb9" stroke="#aa7626" stroke-width="2.5"/>
+<text x="270.0" y="533" font-family="Arial, sans-serif" font-size="28" font-weight="700" text-anchor="middle" fill="#102c42">Actor and</text>
+<text x="270.0" y="567" font-family="Arial, sans-serif" font-size="28" font-weight="700" text-anchor="middle" fill="#102c42">context builder</text>
+<text x="270.0" y="618" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Task · State · Evidence</text>
+<text x="270.0" y="651" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Consumes result; continues work</text>
+<rect x="580" y="490" width="460" height="230" rx="14" fill="white" stroke="#678294" stroke-width="2.5"/>
+<text x="810.0" y="533" font-family="Arial, sans-serif" font-size="28" font-weight="700" text-anchor="middle" fill="#102c42">Task-to-model</text>
+<text x="810.0" y="567" font-family="Arial, sans-serif" font-size="28" font-weight="700" text-anchor="middle" fill="#102c42">selection</text>
+<text x="810.0" y="618" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Explicit task mapping by default</text>
+<text x="810.0" y="651" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Model + prompt + tool configuration</text>
+<rect x="1140" y="490" width="360" height="230" rx="14" fill="white" stroke="#678294" stroke-width="2.5"/>
+<text x="1320.0" y="533" font-family="Arial, sans-serif" font-size="28" font-weight="700" text-anchor="middle" fill="#102c42">Provider</text>
+<text x="1320.0" y="567" font-family="Arial, sans-serif" font-size="28" font-weight="700" text-anchor="middle" fill="#102c42">adapter</text>
+<text x="1320.0" y="618" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Request and result handling</text>
+<text x="1320.0" y="651" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Preserve required capabilities</text>
+<line x1="480" y1="565" x2="580" y2="565" stroke="#102c42" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="580" y1="650" x2="480" y2="650" stroke="#102c42" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="1040" y1="565" x2="1140" y2="565" stroke="#102c42" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="1140" y1="650" x2="1040" y2="650" stroke="#102c42" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="530" y="535" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#102c42">Call</text>
+<text x="530" y="690" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#102c42">Result</text>
+<text x="1090" y="535" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#102c42">Call</text>
+<text x="1090" y="690" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#102c42">Result</text>
+<rect x="1640" y="345" width="520" height="750" rx="14" fill="#fffdf8" stroke="#678294" stroke-width="2.5"/>
+<text x="1900" y="385" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#102c42">CHOSEN MODEL ENDPOINT</text>
+<rect x="1670" y="420" width="460" height="150" rx="14" fill="#e8eef2" stroke="#678294" stroke-width="2.5"/>
+<text x="1900.0" y="463" font-family="Arial, sans-serif" font-size="28" font-weight="700" text-anchor="middle" fill="#102c42">Enterprise model service</text>
+<text x="1900.0" y="514" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Initial managed path</text>
+<line x1="1550" y1="465" x2="1670" y2="465" stroke="#102c42" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="1670" y1="535" x2="1595" y2="535" stroke="#102c42" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="1670" y="650" width="460" height="150" rx="14" fill="#e8eef2" stroke="#678294" stroke-width="2.5"/>
+<text x="1900.0" y="693" font-family="Arial, sans-serif" font-size="28" font-weight="700" text-anchor="middle" fill="#102c42">Direct vendor API</text>
+<text x="1900.0" y="744" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">When the task warrants it</text>
+<line x1="1550" y1="695" x2="1670" y2="695" stroke="#102c42" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="1670" y1="765" x2="1595" y2="765" stroke="#102c42" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="1670" y="880" width="460" height="150" rx="14" fill="#f2dfb9" stroke="#aa7626" stroke-width="2.5"/>
+<text x="1900.0" y="923" font-family="Arial, sans-serif" font-size="28" font-weight="700" text-anchor="middle" fill="#102c42">Team-operated endpoint</text>
+<text x="1900.0" y="974" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">When operating it is justified</text>
+<line x1="1550" y1="925" x2="1670" y2="925" stroke="#102c42" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="1670" y1="995" x2="1595" y2="995" stroke="#102c42" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="1500" y1="565" x2="1550" y2="565" stroke="#102c42" stroke-width="3"/>
+<line x1="1550" y1="465" x2="1550" y2="925" stroke="#102c42" stroke-width="3"/>
+<line x1="1595" y1="535" x2="1595" y2="995" stroke="#102c42" stroke-width="3"/>
+<line x1="1595" y1="650" x2="1500" y2="650" stroke="#102c42" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="1900" y="1070" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#102c42">Routes are alternatives, not fan-out.</text>
+<rect x="580" y="850" width="460" height="175" rx="14" fill="#e8eef2" stroke="#678294" stroke-width="2.5"/>
+<text x="810.0" y="893" font-family="Arial, sans-serif" font-size="28" font-weight="700" text-anchor="middle" fill="#102c42">Optional task classifier</text>
+<text x="810.0" y="944" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Only for genuinely mixed inputs</text>
+<text x="810.0" y="977" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Uncertain → evaluated fallback</text>
+<line x1="810" y1="850" x2="810" y2="720" stroke="#678294" stroke-width="3" stroke-dasharray="6 9" marker-end="url(#arrow)"/>
+<text x="120" y="875" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="start" fill="#102c42">Selection lives in application code.</text>
+<text x="120" y="920" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="start" fill="#102c42">A router service is optional.</text>
+<text x="120" y="990" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#102c42">Capacity and failover come later.</text>
+<line x1="1000" y1="720" x2="1000" y2="780" stroke="#678294" stroke-width="3" stroke-dasharray="6 9"/>
+<line x1="1000" y1="780" x2="1080" y2="780" stroke="#678294" stroke-width="3" stroke-dasharray="6 9"/>
+<line x1="1040" y1="950" x2="1080" y2="950" stroke="#678294" stroke-width="3" stroke-dasharray="6 9"/>
+<line x1="80" y1="720" x2="80" y2="1140" stroke="#678294" stroke-width="3" stroke-dasharray="6 9"/>
+<line x1="1080" y1="780" x2="1080" y2="1140" stroke="#678294" stroke-width="3" stroke-dasharray="6 9"/>
+<line x1="1320" y1="720" x2="1320" y2="1140" stroke="#678294" stroke-width="3" stroke-dasharray="6 9"/>
+<line x1="1900" y1="1095" x2="1900" y2="1140" stroke="#678294" stroke-width="3" stroke-dasharray="6 9"/>
+<line x1="80" y1="1140" x2="1900" y2="1140" stroke="#678294" stroke-width="3" stroke-dasharray="6 9"/>
+<line x1="1110" y1="1140" x2="1110" y2="1190" stroke="#678294" stroke-width="3" stroke-dasharray="6 9" marker-end="url(#arrow)"/>
+<rect x="60" y="1190" width="2100" height="130" rx="14" fill="#e8eef2" stroke="#678294" stroke-width="2.5"/>
+<text x="1110.0" y="1233" font-family="Arial, sans-serif" font-size="28" font-weight="700" text-anchor="middle" fill="#102c42">Shared observability and evaluation</text>
+<text x="1110.0" y="1284" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Task · Route · Model and configuration version · Latency · Usage · Validation · Completed business outcome</text>
+</svg>
