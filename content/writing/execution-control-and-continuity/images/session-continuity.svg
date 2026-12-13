@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2200" height="1170" viewBox="0 0 2200 1170" role="img" aria-labelledby="title desc">
+<title id="title">Act, persist and release</title><desc id="desc">The entry transaction saves a turn before inline or queued dispatch. A worker claims ownership, restores a checkpoint and runs the loop. Checkpoints and outcomes are saved throughout execution. Completion or a durable wait releases ownership; the result returns to the caller. A later turn can use any worker.</desc>
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L9 4.5 L0 9 Z" fill="#102c42"/></marker></defs>
+<rect width="2200" height="1170" fill="#f9f6ef"/>
+<text x="55" y="55" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#426071">AGENTIC SYSTEMS, OUTSIDE IN</text>
+<text x="55" y="115" font-family="Arial, sans-serif" font-size="40" font-weight="700" text-anchor="start" fill="#102c42">Act, persist and release</text>
+<rect x="420" y="190" width="1720" height="220" rx="14" fill="#e8eef2" stroke="#678294" stroke-width="2.5"/>
+<text x="1280.0" y="233" font-family="Arial, sans-serif" font-size="31" font-weight="700" text-anchor="middle" fill="#102c42">Framework / platform persistence + linked business records</text>
+<text x="1280.0" y="276" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Supplied checkpoints · Conversation history · Application operation outcomes</text>
+<text x="1280.0" y="309" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Configure durable backends and retention; use the provided save / restore APIs</text>
+<text x="1280.0" y="342" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Reuse platform dispatch and concurrency control before adding custom machinery</text>
+<rect x="40" y="600" width="280" height="270" rx="14" fill="white" stroke="#102c42" stroke-width="2.5"/>
+<text x="180.0" y="643" font-family="Arial, sans-serif" font-size="27" font-weight="700" text-anchor="middle" fill="#102c42">Caller</text>
+<text x="180.0" y="686" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Conversation ID</text>
+<text x="180.0" y="719" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Request ID</text>
+<text x="180.0" y="752" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">New turn / callback</text>
+<rect x="420" y="600" width="370" height="270" rx="14" fill="white" stroke="#102c42" stroke-width="2.5"/>
+<text x="605.0" y="643" font-family="Arial, sans-serif" font-size="27" font-weight="700" text-anchor="middle" fill="#102c42">1. Accept</text>
+<text x="605.0" y="686" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Server run API or existing jobs</text>
+<text x="605.0" y="719" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Apply request identity</text>
+<text x="605.0" y="752" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Use supplied dispatch</text>
+<rect x="990" y="600" width="550" height="270" rx="14" fill="#f2dfb9" stroke="#aa7626" stroke-width="2.5"/>
+<text x="1265.0" y="643" font-family="Arial, sans-serif" font-size="27" font-weight="700" text-anchor="middle" fill="#102c42">2. Claim and restore</text>
+<text x="1265.0" y="677" font-family="Arial, sans-serif" font-size="27" font-weight="700" text-anchor="middle" fill="#102c42">3. Act and checkpoint</text>
+<text x="1265.0" y="720" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Framework restores / checkpoints</text>
+<text x="1265.0" y="753" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Application supplies tools / behavior</text>
+<text x="1265.0" y="786" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Platform coordinates active work</text>
+<rect x="1700" y="600" width="440" height="270" rx="14" fill="white" stroke="#102c42" stroke-width="2.5"/>
+<text x="1920.0" y="643" font-family="Arial, sans-serif" font-size="27" font-weight="700" text-anchor="middle" fill="#102c42">4. Release</text>
+<text x="1920.0" y="686" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Save at supported boundaries</text>
+<text x="1920.0" y="719" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Return result / waiting status</text>
+<text x="1920.0" y="752" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Host manages idle compute</text>
+<line x1="320" y1="725" x2="420" y2="725" stroke="#102c42" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="790" y1="725" x2="990" y2="725" stroke="#102c42" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="1540" y1="725" x2="1700" y2="725" stroke="#102c42" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="890" y="770" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#102c42">Inline or</text>
+<text x="890" y="803" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#102c42">durable queue</text>
+<line x1="587" y1="410" x2="587" y2="600" stroke="#102c42" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="623" y1="600" x2="623" y2="410" stroke="#102c42" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="657" y="490" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#102c42">Accept / resume</text>
+<line x1="1247" y1="410" x2="1247" y2="600" stroke="#102c42" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="1283" y1="600" x2="1283" y2="410" stroke="#102c42" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="1317" y="490" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#102c42">Load / checkpoint</text>
+<line x1="1902" y1="410" x2="1902" y2="600" stroke="#102c42" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="1938" y1="600" x2="1938" y2="410" stroke="#102c42" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="1972" y="490" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#102c42">Save / return</text>
+<line x1="1920" y1="870" x2="1920" y2="985" stroke="#102c42" stroke-width="3"/>
+<line x1="1920" y1="985" x2="180" y2="985" stroke="#102c42" stroke-width="3"/>
+<line x1="180" y1="985" x2="180" y2="870" stroke="#102c42" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="1100" y="1030" font-family="Arial, sans-serif" font-size="27" font-weight="400" text-anchor="middle" fill="#102c42">Saved response or status returns to the caller; later turns can run on another worker.</text>
+<text x="60" y="1110" font-family="Arial, sans-serif" font-size="28" font-weight="700" text-anchor="start" fill="#102c42">Map these responsibilities to supplied capabilities. Add leases, outboxes or schedulers only for uncovered gaps.</text>
+</svg>

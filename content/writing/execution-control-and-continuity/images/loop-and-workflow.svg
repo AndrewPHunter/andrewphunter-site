@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="1300" viewBox="0 0 2000 1300" role="img" aria-labelledby="title desc">
+<title id="title">One business workflow can cross several executions</title><desc id="desc">A business workflow can call synchronously, persist a wait and resume on a message. Its interpretation step contains a model/tool loop. Compensation is a defined business operation; no specific workflow engine is required.</desc>
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L9 4.5 L0 9 Z" fill="#102c42"/></marker></defs>
+<rect width="2000" height="1300" fill="#f9f6ef"/>
+<text x="55" y="55" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#426071">AGENTIC SYSTEMS, OUTSIDE IN</text>
+<text x="55" y="115" font-family="Arial, sans-serif" font-size="40" font-weight="700" text-anchor="start" fill="#102c42">One business workflow can cross several executions</text>
+<text x="60" y="190" font-family="Arial, sans-serif" font-size="27" font-weight="700" text-anchor="start" fill="#102c42">BASELINE: EXPLICIT BUSINESS COORDINATION</text>
+<rect x="60" y="240" width="400" height="180" rx="14" fill="#f2dfb9" stroke="#aa7626" stroke-width="2.5"/>
+<text x="260.0" y="283" font-family="Arial, sans-serif" font-size="27" font-weight="700" text-anchor="middle" fill="#102c42">Interpret request</text>
+<text x="260.0" y="326" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Agent loop resolves intent</text>
+<text x="260.0" y="359" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Return a structured decision</text>
+<rect x="540" y="240" width="400" height="180" rx="14" fill="white" stroke="#102c42" stroke-width="2.5"/>
+<text x="740.0" y="283" font-family="Arial, sans-serif" font-size="27" font-weight="700" text-anchor="middle" fill="#102c42">Commit step A</text>
+<text x="740.0" y="326" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Invoke business operation</text>
+<text x="740.0" y="359" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Record confirmed result</text>
+<rect x="1020" y="240" width="400" height="180" rx="14" fill="white" stroke="#102c42" stroke-width="2.5"/>
+<text x="1220.0" y="283" font-family="Arial, sans-serif" font-size="27" font-weight="700" text-anchor="middle" fill="#102c42">Await event</text>
+<text x="1220.0" y="326" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Persist waiting state</text>
+<text x="1220.0" y="359" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">End this execution</text>
+<rect x="1500" y="240" width="400" height="180" rx="14" fill="white" stroke="#102c42" stroke-width="2.5"/>
+<text x="1700.0" y="283" font-family="Arial, sans-serif" font-size="27" font-weight="700" text-anchor="middle" fill="#102c42">Commit step B</text>
+<text x="1700.0" y="326" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Resume from recorded state</text>
+<text x="1700.0" y="359" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Complete or compensate</text>
+<line x1="460" y1="315" x2="540" y2="315" stroke="#102c42" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="940" y1="315" x2="1020" y2="315" stroke="#102c42" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="1420" y1="315" x2="1500" y2="315" stroke="#102c42" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="1020" y="540" width="400" height="150" rx="14" fill="#e8eef2" stroke="#678294" stroke-width="2.5"/>
+<text x="1220.0" y="583" font-family="Arial, sans-serif" font-size="27" font-weight="700" text-anchor="middle" fill="#102c42">Message / callback</text>
+<text x="1220.0" y="626" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Load workflow by identifier</text>
+<line x1="1220" y1="540" x2="1220" y2="420" stroke="#102c42" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="1260" y="485" font-family="Arial, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#102c42">Resume</text>
+<rect x="1500" y="540" width="400" height="150" rx="14" fill="#e8eef2" stroke="#678294" stroke-width="2.5"/>
+<text x="1700.0" y="583" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="middle" fill="#102c42">Compensating step</text>
+<text x="1700.0" y="626" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Apply the defined business remedy</text>
+<line x1="1700" y1="420" x2="1700" y2="540" stroke="#102c42" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="1740" y="475" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#102c42">Failure requiring</text>
+<text x="1740" y="510" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#102c42">compensation</text>
+<text x="60" y="510" font-family="Arial, sans-serif" font-size="27" font-weight="400" text-anchor="start" fill="#102c42">Calls can return immediately or resume on an event.</text>
+<text x="60" y="555" font-family="Arial, sans-serif" font-size="27" font-weight="400" text-anchor="start" fill="#102c42">A waiting workflow does not require a live process.</text>
+<text x="60" y="630" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="start" fill="#102c42">Implementation: code + state + messaging,</text>
+<text x="60" y="670" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="start" fill="#102c42">a state-machine library, or a workflow engine.</text>
+<line x1="260" y1="420" x2="260" y2="460" stroke="#678294" stroke-width="3" stroke-dasharray="6 9"/>
+<line x1="260" y1="460" x2="30" y2="460" stroke="#678294" stroke-width="3" stroke-dasharray="6 9"/>
+<line x1="30" y1="460" x2="30" y2="800" stroke="#678294" stroke-width="3" stroke-dasharray="6 9"/>
+<line x1="30" y1="800" x2="60" y2="800" stroke="#678294" stroke-width="3" stroke-dasharray="6 9" marker-end="url(#arrow)"/>
+<rect x="60" y="760" width="1840" height="460" rx="14" fill="#fffdf8" stroke="#678294" stroke-width="2.5"/>
+<text x="95" y="810" font-family="Arial, sans-serif" font-size="27" font-weight="700" text-anchor="start" fill="#102c42">INSIDE THE INTERPRETATION STEP: THE AGENT LOOP</text>
+<rect x="100" y="875" width="420" height="160" rx="14" fill="#f2dfb9" stroke="#aa7626" stroke-width="2.5"/>
+<text x="310.0" y="918" font-family="Arial, sans-serif" font-size="27" font-weight="700" text-anchor="middle" fill="#102c42">Build context</text>
+<text x="310.0" y="961" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">State · History · Evidence</text>
+<rect x="650" y="875" width="470" height="160" rx="14" fill="white" stroke="#102c42" stroke-width="2.5"/>
+<text x="885.0" y="918" font-family="Arial, sans-serif" font-size="27" font-weight="700" text-anchor="middle" fill="#102c42">Probabilistic core</text>
+<text x="885.0" y="961" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Interpret / Propose a tool call</text>
+<rect x="1250" y="875" width="590" height="160" rx="14" fill="white" stroke="#102c42" stroke-width="2.5"/>
+<text x="1545.0" y="918" font-family="Arial, sans-serif" font-size="27" font-weight="700" text-anchor="middle" fill="#102c42">Handle result</text>
+<text x="1545.0" y="961" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Execute tool and continue, or finish</text>
+<line x1="520" y1="950" x2="650" y2="950" stroke="#102c42" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="1120" y1="950" x2="1250" y2="950" stroke="#102c42" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="1545" y1="1035" x2="1545" y2="1120" stroke="#102c42" stroke-width="3"/>
+<line x1="1545" y1="1120" x2="310" y2="1120" stroke="#102c42" stroke-width="3"/>
+<line x1="310" y1="1120" x2="310" y2="1035" stroke="#102c42" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="930" y="1165" font-family="Arial, sans-serif" font-size="26" font-weight="400" text-anchor="middle" fill="#102c42">Tool result updates context; a final decision returns to the business workflow.</text>
+</svg>

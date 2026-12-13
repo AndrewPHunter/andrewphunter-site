@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2100" height="1190" viewBox="0 0 2100 1190" role="img" aria-labelledby="title desc">
+<title id="title">State survives the actor that is using it</title><desc id="desc">Framework or runtime persistence connects actor execution to durable progress, conversation records and artifact storage. Structured state requires consistent updates; history and memory can share the same store. The design uses existing enterprise storage or managed persistence, without prescribing a database product.</desc>
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L9 4.5 L0 9 Z" fill="#102c42"/></marker></defs>
+<rect width="2100" height="1190" fill="#f9f6ef"/>
+<text x="55" y="55" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#426071">AGENTIC SYSTEMS, OUTSIDE IN</text>
+<text x="55" y="115" font-family="Arial, sans-serif" font-size="40" font-weight="700" text-anchor="start" fill="#102c42">State survives the actor that is using it</text>
+<rect x="60" y="185" width="1980" height="205" rx="14" fill="#f2dfb9" stroke="#aa7626" stroke-width="2.5"/>
+<text x="1050.0" y="228" font-family="Arial, sans-serif" font-size="31" font-weight="700" text-anchor="middle" fill="#102c42">Actor execution + framework / runtime persistence</text>
+<text x="1050.0" y="271" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Application defines business state and context selection</text>
+<text x="1050.0" y="304" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Use supplied session serialization, checkpointing and restoration</text>
+<text x="1050.0" y="337" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Load and save using conversation / workflow identity</text>
+<rect x="60" y="530" width="620" height="270" rx="14" fill="#e8eef2" stroke="#678294" stroke-width="2.5"/>
+<text x="370.0" y="573" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="middle" fill="#102c42">Execution and business progress</text>
+<text x="370.0" y="616" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Current step · Pending actions · Outcomes</text>
+<text x="370.0" y="649" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Relational or document / key-value store</text>
+<text x="370.0" y="682" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">or managed checkpoint / workflow service</text>
+<text x="370.0" y="715" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Consistent updates · Stale-write protection</text>
+<line x1="353" y1="390" x2="353" y2="530" stroke="#102c42" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="387" y1="530" x2="387" y2="390" stroke="#102c42" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="740" y="530" width="620" height="270" rx="14" fill="#e8eef2" stroke="#678294" stroke-width="2.5"/>
+<text x="1050.0" y="573" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="middle" fill="#102c42">Conversation and retained memory</text>
+<text x="1050.0" y="616" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Ordered messages · Summaries · Scoped facts</text>
+<text x="1050.0" y="649" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Can share the execution state store</text>
+<text x="1050.0" y="682" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">or use managed history / memory storage</text>
+<text x="1050.0" y="715" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Lookup by conversation / user / project</text>
+<line x1="1033" y1="390" x2="1033" y2="530" stroke="#102c42" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="1067" y1="530" x2="1067" y2="390" stroke="#102c42" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="1420" y="530" width="620" height="270" rx="14" fill="#e8eef2" stroke="#678294" stroke-width="2.5"/>
+<text x="1730.0" y="573" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="middle" fill="#102c42">Large artifacts</text>
+<text x="1730.0" y="616" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Files · Generated outputs · Supporting data</text>
+<text x="1730.0" y="649" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Object storage</text>
+<text x="1730.0" y="682" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Version references retained in state</text>
+<text x="1730.0" y="715" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Protect referenced versions during recovery</text>
+<line x1="1713" y1="390" x2="1713" y2="530" stroke="#102c42" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="1747" y1="530" x2="1747" y2="390" stroke="#102c42" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="505" y="505" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#102c42">Save / restore</text>
+<text x="1185" y="505" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#102c42">Append / retrieve</text>
+<text x="1865" y="505" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#102c42">Write / read</text>
+<rect x="60" y="865" width="960" height="190" rx="14" fill="#e8eef2" stroke="#678294" stroke-width="2.5"/>
+<text x="540.0" y="908" font-family="Arial, sans-serif" font-size="27" font-weight="700" text-anchor="middle" fill="#102c42">Existing enterprise storage services</text>
+<text x="540.0" y="951" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Use framework-supported integrations</text>
+<text x="540.0" y="984" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Team configures access, retention and recovery</text>
+<text x="540.0" y="1017" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Database / storage operation follows the shell</text>
+<rect x="1080" y="865" width="960" height="190" rx="14" fill="#e8eef2" stroke="#678294" stroke-width="2.5"/>
+<text x="1560.0" y="908" font-family="Arial, sans-serif" font-size="27" font-weight="700" text-anchor="middle" fill="#102c42">Managed persistence service</text>
+<text x="1560.0" y="951" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Use supplied session / checkpoint APIs</text>
+<text x="1560.0" y="984" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Provider operates the backing storage</text>
+<text x="1560.0" y="1017" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Choose retention and recovery guarantees that fit</text>
+<text x="60" y="1130" font-family="Arial, sans-serif" font-size="28" font-weight="700" text-anchor="start" fill="#102c42">These are storage responsibilities. They can share a store; they do not require three new services.</text>
+</svg>

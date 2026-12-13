@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1900" height="1140" viewBox="0 0 1900 1140" role="img" aria-labelledby="title desc">
+<title id="title">Preserve the operation across an uncertain response</title><desc id="desc">Persist intent and an operation identifier before dispatch. Confirmed outcomes become progress. A timeout enters reconciliation, where status lookup or an idempotent retry can establish the outcome. Otherwise work remains explicitly unresolved.</desc>
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L9 4.5 L0 9 Z" fill="#102c42"/></marker></defs>
+<rect width="1900" height="1140" fill="#f9f6ef"/>
+<text x="55" y="55" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#426071">AGENTIC SYSTEMS, OUTSIDE IN</text>
+<text x="55" y="115" font-family="Arial, sans-serif" font-size="40" font-weight="700" text-anchor="start" fill="#102c42">Preserve the operation across an uncertain response</text>
+<rect x="60" y="220" width="460" height="230" rx="14" fill="#f2dfb9" stroke="#aa7626" stroke-width="2.5"/>
+<text x="290.0" y="263" font-family="Arial, sans-serif" font-size="27" font-weight="700" text-anchor="middle" fill="#102c42">Record intent durably</text>
+<text x="290.0" y="306" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Stable operation ID + fixed arguments</text>
+<text x="290.0" y="339" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Accepted action · Current progress</text>
+<text x="290.0" y="372" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Before dispatch</text>
+<rect x="650" y="220" width="500" height="230" rx="14" fill="white" stroke="#102c42" stroke-width="2.5"/>
+<text x="900.0" y="263" font-family="Arial, sans-serif" font-size="27" font-weight="700" text-anchor="middle" fill="#102c42">Invoke business operation</text>
+<text x="900.0" y="306" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Validate arguments and authority</text>
+<text x="900.0" y="339" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Pass the same operation ID</text>
+<text x="900.0" y="372" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Apply deadline and retry contract</text>
+<rect x="1280" y="220" width="560" height="230" rx="14" fill="#e8eef2" stroke="#678294" stroke-width="2.5"/>
+<text x="1560.0" y="263" font-family="Arial, sans-serif" font-size="27" font-weight="700" text-anchor="middle" fill="#102c42">Owning business service</text>
+<text x="1560.0" y="306" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Validate current business conditions</text>
+<text x="1560.0" y="339" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Apply the operation</text>
+<text x="1560.0" y="372" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Return outcome / operation status</text>
+<line x1="520" y1="320" x2="650" y2="320" stroke="#102c42" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="1150" y1="295" x2="1280" y2="295" stroke="#102c42" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="1280" y1="390" x2="1150" y2="390" stroke="#102c42" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="1215" y="435" font-family="Arial, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#102c42">Response</text>
+<line x1="900" y1="450" x2="900" y2="510" stroke="#102c42" stroke-width="3"/>
+<line x1="350" y1="510" x2="1370" y2="510" stroke="#102c42" stroke-width="3"/>
+<line x1="350" y1="510" x2="350" y2="590" stroke="#102c42" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="1370" y1="510" x2="1370" y2="590" stroke="#102c42" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="390" y="560" font-family="Arial, sans-serif" font-size="26" font-weight="400" text-anchor="start" fill="#102c42">Confirmed outcome</text>
+<text x="1410" y="560" font-family="Arial, sans-serif" font-size="26" font-weight="400" text-anchor="start" fill="#102c42">Response lost</text>
+<rect x="60" y="590" width="580" height="200" rx="14" fill="#f2dfb9" stroke="#aa7626" stroke-width="2.5"/>
+<text x="350.0" y="633" font-family="Arial, sans-serif" font-size="27" font-weight="700" text-anchor="middle" fill="#102c42">Checkpoint result</text>
+<text x="350.0" y="676" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Record success or known failure</text>
+<text x="350.0" y="709" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Continue, finish or report failure</text>
+<rect x="900" y="590" width="940" height="200" rx="14" fill="#f2dfb9" stroke="#aa7626" stroke-width="2.5"/>
+<text x="1370.0" y="633" font-family="Arial, sans-serif" font-size="27" font-weight="700" text-anchor="middle" fill="#102c42">Reconcile the operation</text>
+<text x="1370.0" y="676" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Look up status by operation ID when supported</text>
+<text x="1370.0" y="709" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Or retry with the same ID under an idempotency guarantee</text>
+<line x1="1370" y1="790" x2="1370" y2="850" stroke="#102c42" stroke-width="3"/>
+<line x1="1130" y1="850" x2="1630" y2="850" stroke="#102c42" stroke-width="3"/>
+<line x1="1130" y1="850" x2="1130" y2="910" stroke="#102c42" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="1630" y1="850" x2="1630" y2="910" stroke="#102c42" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="900" y="910" width="460" height="150" rx="14" fill="#e8eef2" stroke="#678294" stroke-width="2.5"/>
+<text x="1130.0" y="953" font-family="Arial, sans-serif" font-size="27" font-weight="700" text-anchor="middle" fill="#102c42">Outcome established</text>
+<text x="1130.0" y="996" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Checkpoint the result</text>
+<rect x="1420" y="910" width="420" height="150" rx="14" fill="#e8eef2" stroke="#678294" stroke-width="2.5"/>
+<text x="1630.0" y="953" font-family="Arial, sans-serif" font-size="27" font-weight="700" text-anchor="middle" fill="#102c42">Still uncertain</text>
+<text x="1630.0" y="996" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Explicit reconciliation work</text>
+<text x="60" y="900" font-family="Arial, sans-serif" font-size="29" font-weight="700" text-anchor="start" fill="#102c42">Retry the retained operation.</text>
+<text x="60" y="945" font-family="Arial, sans-serif" font-size="27" font-weight="700" text-anchor="start" fill="#102c42">Do not ask the model to recreate it.</text>
+<text x="60" y="1002" font-family="Arial, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#426071">Keep the identifier and arguments unchanged.</text>
+</svg>

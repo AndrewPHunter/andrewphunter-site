@@ -189,6 +189,9 @@
   border-collapse: collapse;
   width: 100%;
   min-width: 600px; /* below this, the wrapper scrolls */
+  overflow-wrap: normal;
+  word-break: normal;
+  hyphens: none;
   font-size: 0.8rem;
   line-height: 1.35;
 }
@@ -219,6 +222,7 @@
   font-weight: 500;
   color: var(--ink);
   border-right: 1px solid var(--rule);
+  min-width: 10rem;
 }
 
 .article-body tbody tr:nth-child(even) td {

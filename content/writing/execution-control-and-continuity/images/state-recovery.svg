@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2100" height="1150" viewBox="0 0 2100 1150" role="img" aria-labelledby="title desc">
+<title id="title">Recovery follows the owner of each persistence service</title><desc id="desc">For team-operated storage, configure backup or replication on the supported backend. For managed persistence, use the provider recovery contract and supported restore or export mechanisms. Both paths must support resumption and reconciliation of external effects.</desc>
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L9 4.5 L0 9 Z" fill="#102c42"/></marker></defs>
+<rect width="2100" height="1150" fill="#f9f6ef"/>
+<text x="55" y="55" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#426071">AGENTIC SYSTEMS, OUTSIDE IN</text>
+<text x="55" y="115" font-family="Arial, sans-serif" font-size="40" font-weight="700" text-anchor="start" fill="#102c42">Recovery follows the owner of each persistence service</text>
+<rect x="60" y="185" width="950" height="520" rx="14" fill="#fffdf8" stroke="#678294" stroke-width="2.5"/>
+<text x="95" y="235" font-family="Arial, sans-serif" font-size="28" font-weight="700" text-anchor="start" fill="#102c42">WE OPERATE THE BACKEND</text>
+<rect x="100" y="280" width="870" height="180" rx="14" fill="#e8eef2" stroke="#678294" stroke-width="2.5"/>
+<text x="535.0" y="323" font-family="Arial, sans-serif" font-size="27" font-weight="700" text-anchor="middle" fill="#102c42">Framework backend + application stores</text>
+<text x="535.0" y="366" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Configure HA, backups and artifact protection</text>
+<text x="535.0" y="399" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Start with one active region and an off-region restore path</text>
+<line x1="535" y1="460" x2="535" y2="510" stroke="#102c42" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="100" y="510" width="870" height="150" rx="14" fill="#e8eef2" stroke="#678294" stroke-width="2.5"/>
+<text x="535.0" y="553" font-family="Arial, sans-serif" font-size="27" font-weight="700" text-anchor="middle" fill="#102c42">Restore / promote through supported mechanisms</text>
+<text x="535.0" y="596" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Add a replicated standby when restore misses the target</text>
+<rect x="1090" y="185" width="950" height="520" rx="14" fill="#fffdf8" stroke="#678294" stroke-width="2.5"/>
+<text x="1125" y="235" font-family="Arial, sans-serif" font-size="28" font-weight="700" text-anchor="start" fill="#102c42">PROVIDER OPERATES THE STORE</text>
+<rect x="1130" y="280" width="870" height="180" rx="14" fill="#e8eef2" stroke="#678294" stroke-width="2.5"/>
+<text x="1565.0" y="323" font-family="Arial, sans-serif" font-size="27" font-weight="700" text-anchor="middle" fill="#102c42">Managed session / checkpoint / memory service</text>
+<text x="1565.0" y="366" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Verify retention, recovery guarantees and region scope</text>
+<text x="1565.0" y="399" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Use documented restore / export options</text>
+<line x1="1565" y1="460" x2="1565" y2="510" stroke="#102c42" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="1130" y="510" width="870" height="150" rx="14" fill="#f2dfb9" stroke="#aa7626" stroke-width="2.5"/>
+<text x="1565.0" y="553" font-family="Arial, sans-serif" font-size="27" font-weight="700" text-anchor="middle" fill="#102c42">Recovery contract must meet the application need</text>
+<text x="1565.0" y="596" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">An unmet requirement changes the service or backend choice</text>
+<line x1="535" y1="705" x2="535" y2="765" stroke="#102c42" stroke-width="3"/>
+<line x1="1565" y1="705" x2="1565" y2="765" stroke="#102c42" stroke-width="3"/>
+<line x1="535" y1="765" x2="1565" y2="765" stroke="#102c42" stroke-width="3"/>
+<line x1="1050" y1="765" x2="1050" y2="825" stroke="#102c42" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="220" y="825" width="1660" height="175" rx="14" fill="#f2dfb9" stroke="#aa7626" stroke-width="2.5"/>
+<text x="1050.0" y="868" font-family="Arial, sans-serif" font-size="29" font-weight="700" text-anchor="middle" fill="#102c42">Resume through the framework / platform; reconcile business effects</text>
+<text x="1050.0" y="911" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Confirm referenced artifacts survived and isolate old execution before failover</text>
+<text x="1050.0" y="944" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">A restored checkpoint does not prove whether a downstream action completed</text>
+<text x="60" y="1080" font-family="Arial, sans-serif" font-size="28" font-weight="700" text-anchor="start" fill="#102c42">Use supplied recovery machinery. Test the end-to-end result against the business recovery target.</text>
+</svg>
