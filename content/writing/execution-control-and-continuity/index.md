@@ -4,7 +4,7 @@ series:
 part: 3
 title: "Execution, Control and Continuity"
 date: 2026-12-12
-draft: true
+draft: false
 description: "Choosing an agent framework, separating the agent loop from business workflow, and designing hosting, context, tools and session continuity around the team and the work."
 type: application
 category: applications

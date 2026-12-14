@@ -4,7 +4,7 @@ series:
 part: 5
 title: "What Retrieval Does This System Need?"
 date: 2026-12-13
-draft: true
+draft: false
 description: "Choosing the information path an agent needs: business APIs, enterprise analytics, supplied context or document retrieval, and how much preparation and search the team should operate."
 type: application
 category: applications

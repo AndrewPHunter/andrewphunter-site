@@ -4,7 +4,7 @@ series:
 part: 6
 title: "Make Capacity, Cost and Failover Part of the Design"
 date: 2026-12-13
-draft: true
+draft: false
 description: "Size an agent by the business work it finishes. Revisit model routing and document retrieval when live and batch traffic compete, a provider goes down, or the standby index falls behind."
 type: application
 category: applications

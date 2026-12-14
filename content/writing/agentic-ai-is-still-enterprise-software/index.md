@@ -4,7 +4,7 @@ series:
 part: 1
 title: "Agentic AI Is Still Enterprise Software"
 date: 2026-12-11
-draft: true
+draft: false
 description: "What does 'it depends' actually depend on? Designing agentic systems around the enterprise, the team and the work, with a probabilistic core inside familiar architecture."
 type: application
 category: applications

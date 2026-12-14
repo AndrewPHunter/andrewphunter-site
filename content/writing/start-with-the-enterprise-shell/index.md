@@ -4,7 +4,7 @@ series:
 part: 2
 title: "Start with the Enterprise Shell"
 date: 2026-12-12
-draft: true
+draft: false
 description: "Before choosing an agent framework, establish who owns the operational work and whether the team can support it. Hosting, identity, enterprise data and observability make the choices concrete."
 type: application
 category: applications

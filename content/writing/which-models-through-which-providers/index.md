@@ -4,7 +4,7 @@ series:
 part: 4
 title: "Which Models, Through Which Providers?"
 date: 2026-12-13
-draft: true
+draft: false
 description: "Choosing the capabilities inside the probabilistic core: managed models, direct APIs, self-hosting, task routing and when fine-tuning earns its ongoing cost."
 type: application
 category: applications
