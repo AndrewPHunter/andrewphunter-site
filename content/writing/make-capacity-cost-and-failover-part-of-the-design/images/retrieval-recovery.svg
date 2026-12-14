@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="650" viewBox="0 0 1100 650" role="img" aria-labelledby="title desc">
+<title id="title">Can the rep still read the fee clause?</title><desc id="desc">During recovery the alternate must enforce current permissions and return the applicable document revision.</desc>
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L9 4.5 L0 9 Z" fill="#102c42"/></marker></defs>
+<rect width="1100" height="650" fill="#f9f6ef"/>
+<text x="32" y="40" font-family="Arial, sans-serif" font-size="16" font-weight="700" text-anchor="start" fill="#426071">AGENTIC SYSTEMS, OUTSIDE IN   /   06</text>
+<text x="32" y="93" font-family="Arial, sans-serif" font-size="36" font-weight="700" text-anchor="start" fill="#102c42">Can the rep still read the fee clause?</text>
+<rect x="32" y="118" width="1036" height="62" rx="14" fill="#e8eef2" stroke="#678294" stroke-width="2.5"/>
+<text x="52" y="157" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#102c42">Agreement lookup</text>
+<text x="260" y="157" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#102c42">Use a secondary with the applicable revision and current permissions.</text>
+<rect x="32" y="275" width="240" height="90" rx="14" fill="#f2dfb9" stroke="#678294" stroke-width="2.5"/>
+<text x="152.0" y="311" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#102c42">Case actor</text>
+<text x="152.0" y="341" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#426071">Shipment and caller</text>
+<rect x="345" y="275" width="305" height="90" rx="14" fill="#f2dfb9" stroke="#678294" stroke-width="2.5"/>
+<text x="497.5" y="311" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#102c42">Scoped search + read</text>
+<text x="497.5" y="341" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#426071">Enforce access and revision</text>
+<line x1="272" y1="305" x2="345" y2="305" stroke="#102c42" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="345" y1="332" x2="272" y2="332" stroke="#102c42" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="730" y="211" width="338" height="90" rx="14" fill="#e8eef2" stroke="#678294" stroke-width="2.5"/>
+<text x="899.0" y="247" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#102c42">Serving index</text>
+<text x="899.0" y="277" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#426071">Unavailable in Region A</text>
+<rect x="730" y="350" width="338" height="90" rx="14" fill="#e8eef2" stroke="#678294" stroke-width="2.5"/>
+<text x="899.0" y="386" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#102c42">Secondary index</text>
+<text x="899.0" y="416" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#426071">Check access and freshness</text>
+<line x1="650" y1="305" x2="676" y2="305" stroke="#102c42" stroke-width="3"/>
+<line x1="676" y1="240" x2="676" y2="382" stroke="#102c42" stroke-width="3"/>
+<line x1="702" y1="267" x2="702" y2="409" stroke="#102c42" stroke-width="3"/>
+<line x1="702" y1="332" x2="650" y2="332" stroke="#102c42" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="676" y1="240" x2="730" y2="240" stroke="#102c42" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="730" y1="267" x2="702" y2="267" stroke="#102c42" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="676" y1="382" x2="730" y2="382" stroke="#102c42" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="730" y1="409" x2="702" y2="409" stroke="#102c42" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="942" y1="180" x2="942" y2="210" stroke="#678294" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="730" y="332" font-family="Arial, sans-serif" font-size="16" font-weight="700" text-anchor="start" fill="#426071">PRIMARY UNAVAILABLE</text>
+<rect x="52" y="463" width="557" height="45" rx="14" fill="#f9f6ef" stroke="#aa7626" stroke-width="2.5"/>
+<text x="65" y="493" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#102c42">No eligible copy? Keep the dispute open for follow-up.</text>
+<line x1="152" y1="365" x2="152" y2="539" stroke="#678294" stroke-width="3" stroke-dasharray="6 9"/>
+<line x1="497" y1="365" x2="497" y2="539" stroke="#678294" stroke-width="3" stroke-dasharray="6 9"/>
+<line x1="884" y1="440" x2="884" y2="539" stroke="#678294" stroke-width="3" stroke-dasharray="6 9"/>
+<rect x="32" y="539" width="1036" height="80" rx="14" fill="#e8eef2" stroke="#678294" stroke-width="2.5"/>
+<text x="55" y="572" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#102c42">Observability</text>
+<text x="55" y="598" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#102c42">Trace the agreement revision, access decision, search latency, sections read and replica lag.</text>
+</svg>

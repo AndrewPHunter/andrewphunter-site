@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="684" viewBox="0 0 1160 684" role="img" aria-labelledby="title desc">
+<title id="title">Two workers, one remaining slot</title><desc id="desc">Two different requests share a pool. A locks the pool row while B waits. A commits its reservation and releases the lock. B sees zero capacity and records a wait. The adapter can now dispatch A without holding a database lock.</desc>
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L9 4.5 L0 9 Z" fill="#102c42"/></marker></defs>
+<rect width="1160" height="684" fill="#f9f6ef"/>
+<text x="36" y="46" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#426071">AGENTIC SYSTEMS, OUTSIDE IN   /   ADMISSION TRANSACTION</text>
+<text x="36" y="104" font-family="Arial, sans-serif" font-size="40" font-weight="700" text-anchor="start" fill="#102c42">Two workers, one remaining slot</text>
+<text x="36" y="146" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#102c42">Both calls have enough tokens. Both workers saw the same free slot.</text>
+<rect x="36" y="184" width="329" height="53" rx="14" fill="#e8eef2" stroke="#678294" stroke-width="2.5"/>
+<text x="200.5" y="218" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#102c42">Admission worker A</text>
+<rect x="373" y="184" width="403" height="53" rx="14" fill="#e8eef2" stroke="#678294" stroke-width="2.5"/>
+<text x="574.5" y="218" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#102c42">Authoritative pool row</text>
+<rect x="784" y="184" width="340" height="53" rx="14" fill="#e8eef2" stroke="#678294" stroke-width="2.5"/>
+<text x="954.0" y="218" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#102c42">Admission worker B</text>
+<rect x="36" y="250" width="329" height="64" rx="14" fill="white" stroke="#678294" stroke-width="2.5"/>
+<text x="200.5" y="290" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="middle" fill="#102c42">Lock pool for attempt A.</text>
+<rect x="373" y="250" width="403" height="64" rx="14" fill="#f2dfb9" stroke="#678294" stroke-width="2.5"/>
+<text x="574.5" y="290" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="middle" fill="#102c42">1 free  ·  A holds the row lock</text>
+<rect x="784" y="250" width="340" height="64" rx="14" fill="white" stroke="#678294" stroke-width="2.5"/>
+<text x="954.0" y="290" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="middle" fill="#102c42">Request the same lock. Wait.</text>
+<rect x="36" y="328" width="329" height="64" rx="14" fill="white" stroke="#678294" stroke-width="2.5"/>
+<text x="200.5" y="368" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="middle" fill="#102c42">Debit slot and write grant A.</text>
+<rect x="373" y="328" width="403" height="64" rx="14" fill="#f2dfb9" stroke="#678294" stroke-width="2.5"/>
+<text x="574.5" y="368" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="middle" fill="#102c42">0 free  ·  changes uncommitted</text>
+<rect x="784" y="328" width="340" height="64" rx="14" fill="white" stroke="#678294" stroke-width="2.5"/>
+<text x="954.0" y="368" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="middle" fill="#102c42">Still waiting for A.</text>
+<rect x="36" y="406" width="329" height="64" rx="14" fill="white" stroke="#678294" stroke-width="2.5"/>
+<text x="200.5" y="446" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="middle" fill="#102c42">Commit. Grant A can dispatch.</text>
+<rect x="373" y="406" width="403" height="64" rx="14" fill="#f2dfb9" stroke="#678294" stroke-width="2.5"/>
+<text x="574.5" y="446" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="middle" fill="#102c42">0 free  ·  A releases the lock</text>
+<rect x="784" y="406" width="340" height="64" rx="14" fill="white" stroke="#678294" stroke-width="2.5"/>
+<text x="954.0" y="446" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="middle" fill="#102c42">Acquire lock. Read 0 free.</text>
+<rect x="36" y="484" width="329" height="64" rx="14" fill="white" stroke="#678294" stroke-width="2.5"/>
+<text x="200.5" y="524" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="middle" fill="#102c42">Call provider after commit.</text>
+<rect x="373" y="484" width="403" height="64" rx="14" fill="#f2dfb9" stroke="#678294" stroke-width="2.5"/>
+<text x="574.5" y="524" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="middle" fill="#102c42">0 free  ·  only grant A exists</text>
+<rect x="784" y="484" width="340" height="64" rx="14" fill="white" stroke="#678294" stroke-width="2.5"/>
+<text x="954.0" y="524" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="middle" fill="#102c42">Record wait. Commit. No call.</text>
+<text x="36" y="611" font-family="Arial, sans-serif" font-size="25" font-weight="700" text-anchor="start" fill="#102c42">If A rolls back, B reads one free slot and can take it.</text>
+<text x="36" y="648" font-family="Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#102c42">The transaction ends before dispatch. The durable reservation lives until settlement.</text>
+</svg>
