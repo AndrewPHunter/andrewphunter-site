@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="612" viewBox="0 0 1240 612" role="img" aria-labelledby="title desc">
+<title id="title">Same wrong answer. Where did the exception go?</title><desc id="desc">Turn 1842 retrieved the exception and lost it during context reduction. Turn 1907 never retrieved it. Neither final prompt included the exception, so neither tests rule application.</desc>
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L9 4.5 L0 9 Z" fill="#102c42"/></marker></defs>
+<rect width="1240" height="612" fill="#f9f6ef"/>
+<text x="36" y="41" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#426071">AGENTIC SYSTEMS, OUTSIDE IN   /   07</text>
+<text x="36" y="93" font-family="Arial, sans-serif" font-size="37" font-weight="700" text-anchor="start" fill="#102c42">Same wrong answer. Where did the exception go?</text>
+<text x="36" y="141" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#426071">ALTERNATE ROUTE    /    BOTH ANSWERS SAID TO CHARGE THE FEE</text>
+<text x="523" y="202" font-family="Arial, sans-serif" font-size="30" font-weight="700" text-anchor="middle" fill="#102c42">Turn 1842</text>
+<text x="523" y="235" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#426071">18 minutes late</text>
+<text x="992" y="202" font-family="Arial, sans-serif" font-size="30" font-weight="700" text-anchor="middle" fill="#102c42">Turn 1907</text>
+<text x="992" y="235" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#426071">23 minutes late</text>
+<line x1="36" y1="252" x2="1204" y2="252" stroke="#678294" stroke-width="3"/>
+<text x="36" y="310" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="start" fill="#102c42">Agreement</text>
+<rect x="310" y="271" width="425" height="59" rx="8" fill="#e8eef2" stroke="#678294" stroke-width="2.5"/>
+<text x="522" y="309" font-family="Arial, sans-serif" font-size="24" font-weight="400" text-anchor="middle" fill="#102c42">Fee clause + exception</text>
+<rect x="779" y="271" width="425" height="59" rx="8" fill="#e8eef2" stroke="#678294" stroke-width="2.5"/>
+<text x="991" y="309" font-family="Arial, sans-serif" font-size="24" font-weight="400" text-anchor="middle" fill="#102c42">Fee clause + exception</text>
+<text x="36" y="390" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="start" fill="#102c42">Retrieved</text>
+<rect x="310" y="351" width="425" height="59" rx="8" fill="#e8eef2" stroke="#678294" stroke-width="2.5"/>
+<text x="522" y="389" font-family="Arial, sans-serif" font-size="24" font-weight="400" text-anchor="middle" fill="#102c42">Fee clause + exception</text>
+<rect x="779" y="351" width="425" height="59" rx="8" fill="#f2dfb9" stroke="#aa7626" stroke-width="2.5"/>
+<text x="991" y="389" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#102c42">Exception missing</text>
+<text x="36" y="470" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="start" fill="#102c42">Final prompt</text>
+<rect x="310" y="431" width="425" height="59" rx="8" fill="#f2dfb9" stroke="#aa7626" stroke-width="2.5"/>
+<text x="522" y="469" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#102c42">Exception missing</text>
+<rect x="779" y="431" width="425" height="59" rx="8" fill="white" stroke="#678294" stroke-width="2.5"/>
+<text x="991" y="469" font-family="Arial, sans-serif" font-size="24" font-weight="400" text-anchor="middle" fill="#102c42">Fee clause only</text>
+<line x1="36" y1="515" x2="1204" y2="515" stroke="#678294" stroke-width="3"/>
+<text x="36" y="567" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="start" fill="#102c42">Fix</text>
+<text x="523" y="567" font-family="Arial, sans-serif" font-size="25" font-weight="700" text-anchor="middle" fill="#102c42">Keep linked clauses together</text>
+<text x="992" y="567" font-family="Arial, sans-serif" font-size="25" font-weight="700" text-anchor="middle" fill="#102c42">Fetch the linked exception</text>
+</svg>

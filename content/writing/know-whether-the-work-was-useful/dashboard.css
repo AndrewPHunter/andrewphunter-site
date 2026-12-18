@@ -1,0 +1,91 @@
+.q7 {
+  --navy: #102c42; --teal: #13617a; --ochre: #a2590a; --edge: #c3d0d6;
+  min-width: 0; margin: 1.6rem 0; overflow: hidden; border-radius: 10px;
+  border: 1px solid var(--edge); color: var(--navy); background: white;
+  font: 15px/1.45 Arial, sans-serif; font-variant-numeric: tabular-nums;
+}
+.q7-hidden {position:absolute; width:1px; height:1px; clip-path:inset(50%); overflow:hidden}
+.q7-top {display:flex; align-items:center; flex-wrap:wrap; gap:4px 12px; justify-content:space-between; background:var(--navy); color:white; padding:14px 18px}
+.q7-top b {font:500 20px/1.35 var(--font-display)}
+.q7-top span,.q7-caption {font:500 12px/1.5 var(--font-mono); letter-spacing:.04em; text-transform:uppercase}
+.q7-top span {color:#f2dfb9}
+.q7 label {display:inline-block; margin:8px 0 0 4px; padding:9px 14px; cursor:pointer; font-weight:600; border-bottom:3px solid transparent}
+.q7 label:hover {background:#eef5f7}
+.q7 input:checked+label {border-color:var(--teal); color:var(--teal)}
+.q7 input:focus-visible+label,.q7 summary:focus-visible {outline:2px solid var(--ochre); outline-offset:-2px}
+.q7-panel {display:none}
+#q7-all:checked~.q7-all,#q7-primary:checked~.q7-primary,#q7-alternate:checked~.q7-alternate {display:block}
+.q7-kpis,.q7-quality {display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); border-block:1px solid var(--edge); gap:1px; background:var(--edge)}
+.q7-kpis>div {background:#eef3f6; padding:14px 8px 14px 15px; font-size:14px}
+.q7-kpis b,.q7-quality strong {font:500 24px/1.5 var(--font-mono); letter-spacing:-.04em}
+.q7-kpis b {display:block}
+.q7-kpis small {font-size:12px; color:#415e70}
+.q7-quality {grid-template-columns:1fr 1fr; border-top:0}
+.q7-quality>div {background:white; padding:14px 18px; font-size:14px}
+.q7-quality b {display:block; margin-bottom:3px}
+.q7-quality b:before {content:''; display:inline-block; width:10px; height:10px; background:currentColor; margin-right:7px}
+.q7-quality strong {margin-right:6px; white-space:nowrap}
+.q7-auto b,.q7-auto strong {color:var(--teal)}
+.q7-auto b:before {border-radius:50%}
+.q7-human b,.q7-human strong {color:var(--ochre)}
+.q7-plot,.q7-cases {padding:14px 18px 10px}
+.q7 svg {display:block; width:100%; margin-top:6px; font:12px var(--font-mono); fill:#3c596b}
+.q7 summary {cursor:pointer; padding:8px 0; color:var(--teal); font-size:14px}
+.q7 summary:hover {text-decoration:underline}
+.q7-counts {display:grid; grid-template-columns:1fr 1fr 1fr; gap:5px; font-size:14px}
+.q7-status {background:#eef3f6; padding:10px 18px; font-size:14px; border-block:1px solid var(--edge)}
+.q7-caption {font-weight:600; margin-bottom:6px}
+.q7-cases details {border-top:1px solid #d7e0e3}
+.q7-cases summary {display:grid; grid-template-columns:1fr 1fr 1fr 20px; align-items:center; padding:11px 0}
+.q7-cases summary::-webkit-details-marker {display:none}
+.q7-cases summary span:first-child {font-family:var(--font-mono)}
+.q7-cases summary:after {content:'+'; font:bold 18px/1 var(--font-mono); text-align:right}
+.q7-cases details[open] summary:after {content:'−'}
+.q7-cases summary b {color:#923d1c}
+.q7-cases details div {font-size:15px; padding-bottom:9px}
+@media(max-width:680px){
+  .q7-kpis {grid-template-columns:1fr 1fr}
+  .q7 label {font-size:14px; padding:10px 7px; margin-left:2px}
+  .q7-quality>div,.q7-kpis>div,.q7-plot,.q7-cases,.q7-top,.q7-status {padding:10px}
+  .q7-quality strong {display:block}
+  .q7 svg {font:15px Arial,sans-serif}
+  .q7-cases summary {grid-template-columns:1fr 1fr 1fr 16px; font-size:13px}
+}
+@media print {
+  .q7 {break-inside:avoid}
+  .q7 input+label,.q7 .q7-panel {display:none!important}
+  .q7 .q7-all {display:block!important}
+}
+
+/* Sampling and paired verdicts use the same palette as the operations view. */
+.q7-prompt {padding-left:18px; font-weight:bold}
+.q7-sampling label {min-width:54px; text-align:center}
+#q7-risk-0:checked~.q7-risk-0,#q7-risk-1:checked~.q7-risk-1,#q7-risk-2:checked~.q7-risk-2 {display:block}
+.q7-risk-chart {padding:16px 18px; border-top:1px solid var(--edge)}
+.q7-bar {display:grid; grid-template-columns:6em 3em 1fr 4em; gap:10px; align-items:center; padding:7px 0}
+.q7-bar svg {margin:0; height:16px}
+.q7-bar b {color:var(--teal); text-align:right}
+.q7-sampling details {padding:0 18px 6px; font-size:14px}
+.q7-sampling details[open] {padding-bottom:14px}
+.q7-pairs,.q7-key {display:flex; flex-wrap:wrap; gap:5px; margin:10px 0}
+.q7-pairs i {width:21px; height:21px; background:var(--teal); border-radius:3px; color:white; font:bold 17px/21px Arial,sans-serif; text-align:center}
+.q7-pairs .miss {background:#923d1c}
+.q7-pairs .alarm {background:#f2dfb9; color:var(--navy); box-shadow:inset 0 0 0 1px #aa7626}
+.q7-pairs .both-fail {background:var(--navy)}
+.q7-key {column-gap:14px; font-weight:bold}
+.q7-key span:before {content:''; display:inline-block; width:10px; height:10px; background:var(--teal); margin-right:6px}
+.q7-key span:nth-last-child(3):not(:first-child):before {background:var(--navy)}
+.q7-key span:nth-last-child(2):before {background:#923d1c}
+.q7-key span:last-child:before {background:#f2dfb9; box-shadow:inset 0 0 0 1px #aa7626}
+@media(max-width:600px){
+  .q7-risk-chart,.q7-sampling details {padding-inline:10px}
+  .q7-prompt {padding-left:10px; font-size:14px}
+  .q7-sampling label {min-width:42px; padding-inline:5px}
+  .q7-bar {grid-template-columns:5.7em 2.6em 1fr 4em; font-size:13px; gap:4px}
+  .q7-pairs {max-width:255px}
+}
+@media print {
+  .q7-sampling .q7-panel,.q7-sampling .q7-prompt,.q7-sampling details {display:none!important}
+  .q7-sampling .q7-panel.q7-risk-1 {display:block!important}
+  .q7 {-webkit-print-color-adjust:exact; print-color-adjust:exact}
+}

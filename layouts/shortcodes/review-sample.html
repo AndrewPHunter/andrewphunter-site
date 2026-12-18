@@ -1,0 +1,36 @@
+{{- $css := .Page.Resources.Get "dashboard.css" | minify | fingerprint -}}
+<link rel="stylesheet" href="{{ $css.RelPermalink }}">
+{{- $rates := slice 0.5 1 5 -}}
+<fieldset class="q7 q7-sampling">
+  <legend class="q7-hidden">Assumed percentage of wrong answers</legend>
+  <div class="q7-top"><b>What will billing catch?</b><span>3 minutes per review</span></div>
+  <span class="q7-prompt">Assumed error rate</span>
+  {{ range $i, $pct := $rates }}
+    <input class="q7-hidden" type="radio" name="review-risk" id="q7-risk-{{ $i }}" {{ if eq $i 1 }}checked{{ end }}>
+    <label for="q7-risk-{{ $i }}">{{ $pct }}%</label>
+  {{ end }}
+  {{ range $i, $pct := $rates }}
+    {{ $success := sub 1.0 (div $pct 100.0) }}
+    {{ $needed := int (math.Ceil (div (math.Log 0.05) (math.Log $success))) }}
+    <div class="q7-panel q7-risk-{{ $i }}" role="group" aria-label="Results for {{ $pct }}% errors">
+      <div class="q7-risk-chart">
+        <div class="q7-caption">Chance of finding at least one wrong answer</div>
+        {{ range $n := slice 20 60 100 300 }}
+          {{ $chance := mul 100.0 (sub 1.0 (math.Pow $success $n)) }}
+          <div class="q7-bar">
+            <span>{{ $n }} reviews</span><span>{{ div $n 20 }} hr</span>
+            <svg viewBox="0 0 100 5" preserveAspectRatio="none" aria-hidden="true">
+              <rect width="100" height="5" fill="#e8eef2"/>
+              <rect width="{{ $chance }}" height="5" fill="#13617a"/>
+            </svg>
+            <b>{{ if gt $chance 99.9 }}&gt;99.9{{ else }}{{ printf "%.1f" $chance }}{{ end }}%</b>
+          </div>
+        {{ end }}
+      </div>
+      <div class="q7-status">For a 95% chance, billing needs <b>{{ $needed }} reviews</b> at a {{ $pct }}% error rate.</div>
+    </div>
+  {{ end }}
+  <details><summary>How the numbers work</summary>
+    If each answer independently has probability <i>p</i> of being wrong and the reviewer catches every mistake, the chance of catching at least one in <i>n</i> reviews is 1 − (1 − <i>p</i>)<sup>n</sup>. Review times exclude follow-up.
+  </details>
+</fieldset>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="648" viewBox="0 0 1240 648" role="img" aria-labelledby="title desc">
+<title id="title">Would billing have charged the fee?</title><desc id="desc">Two independent paths for Turn 1842. Billing applies the original agreement to the late arrival before seeing the answer the rep received. Comparing the paths reveals a missing exception.</desc>
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L9 4.5 L0 9 Z" fill="#102c42"/></marker></defs>
+<rect width="1240" height="648" fill="#f9f6ef"/>
+<text x="36" y="41" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#426071">AGENTIC SYSTEMS, OUTSIDE IN   /   07</text>
+<text x="36" y="93" font-family="Arial, sans-serif" font-size="37" font-weight="700" text-anchor="start" fill="#102c42">Would billing have charged the fee?</text>
+<text x="36" y="145" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#426071">Turn 1842    /    WHAT THE MODEL SAW</text>
+<text x="654" y="145" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#426071">WHAT BILLING CAN VERIFY</text>
+<rect x="36" y="164" width="550" height="142" rx="14" fill="white" stroke="#678294" stroke-width="2.5"/>
+<text x="311" y="204" font-family="Arial, sans-serif" font-size="27" font-weight="700" text-anchor="middle" fill="#102c42">Final model request</text>
+<text x="311" y="245" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Arrival at 12:18  ·  Window ends at noon</text>
+<text x="311" y="278" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Fee clause  ·  No exception in the prompt</text>
+<line x1="311" y1="306" x2="311" y2="351" stroke="#102c42" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="36" y="351" width="550" height="73" rx="14" fill="#e8eef2" stroke="#678294" stroke-width="2.5"/>
+<text x="311" y="396" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="middle" fill="#102c42">Answer shown to the rep: charge</text>
+<line x1="311" y1="424" x2="311" y2="483" stroke="#102c42" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="654" y="164" width="550" height="142" rx="14" fill="white" stroke="#aa7626" stroke-width="2.5"/>
+<text x="929" y="204" font-family="Arial, sans-serif" font-size="27" font-weight="700" text-anchor="middle" fill="#102c42">Shipment record + full agreement</text>
+<text x="929" y="245" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Arrival at 12:18  ·  Window ends at noon</text>
+<text x="929" y="278" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">Fee waived if the driver arrives late</text>
+<line x1="929" y1="306" x2="929" y2="351" stroke="#102c42" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="654" y="351" width="550" height="73" rx="14" fill="#f2dfb9" stroke="#aa7626" stroke-width="2.5"/>
+<text x="929" y="396" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="middle" fill="#102c42">Independent decision: waive</text>
+<line x1="929" y1="424" x2="929" y2="483" stroke="#102c42" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="36" y="483" width="1168" height="135" rx="14" fill="white" stroke="#678294" stroke-width="2.5"/>
+<text x="620" y="525" font-family="Arial, sans-serif" font-size="29" font-weight="700" text-anchor="middle" fill="#102c42">Compare the decisions, then check the explanation</text>
+<text x="620" y="564" font-family="Arial, sans-serif" font-size="24" font-weight="400" text-anchor="middle" fill="#102c42">The fee clause is real. The late arrival makes the exception decisive.</text>
+<text x="620" y="597" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#426071">The trace tells us where the exception went missing.</text>
+</svg>

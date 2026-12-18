@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="566" viewBox="0 0 1240 566" role="img" aria-labelledby="title desc">
+<title id="title">Monday’s review belongs to Friday’s answer</title><desc id="desc">The turn ID links Friday’s delivery to Monday’s review. Keep the original delivery time and the review time. Update Friday’s quality score and measure the review delay separately.</desc>
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L9 4.5 L0 9 Z" fill="#102c42"/></marker></defs>
+<rect width="1240" height="566" fill="#f9f6ef"/>
+<text x="36" y="41" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#426071">AGENTIC SYSTEMS, OUTSIDE IN   /   07</text>
+<text x="36" y="93" font-family="Arial, sans-serif" font-size="37" font-weight="700" text-anchor="start" fill="#102c42">Monday’s review belongs to Friday’s answer</text>
+<line x1="68" y1="159" x2="1172" y2="159" stroke="#678294" stroke-width="3"/>
+<circle cx="68" cy="159" r="11" fill="#678294" stroke="#f9f6ef" stroke-width="4"/>
+<text x="68" y="139" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#426071">FRIDAY</text>
+<rect x="36" y="187" width="360" height="142" rx="14" fill="#e8eef2" stroke="#678294" stroke-width="2.5"/>
+<text x="216" y="227" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="middle" fill="#102c42">Reply displayed</text>
+<text x="216" y="270" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#426071">Turn 1842  ·  Alternate route</text>
+<text x="216" y="301" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#426071">Save the original trace ID</text>
+<circle cx="472" cy="159" r="11" fill="#678294" stroke="#f9f6ef" stroke-width="4"/>
+<text x="472" y="139" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#426071">WEEKEND</text>
+<rect x="440" y="187" width="360" height="142" rx="14" fill="white" stroke="#678294" stroke-width="2.5"/>
+<text x="620" y="227" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="middle" fill="#102c42">New release</text>
+<text x="620" y="270" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#426071">Prompt changes</text>
+<text x="620" y="301" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#426071">New turns use the fix</text>
+<circle cx="876" cy="159" r="11" fill="#aa7626" stroke="#f9f6ef" stroke-width="4"/>
+<text x="876" y="139" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#426071">MONDAY</text>
+<rect x="844" y="187" width="360" height="142" rx="14" fill="#f2dfb9" stroke="#aa7626" stroke-width="2.5"/>
+<text x="1024" y="227" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="middle" fill="#102c42">Billing flags the error</text>
+<text x="1024" y="270" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#426071">Review of Turn 1842</text>
+<text x="1024" y="301" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#426071">Link to the original trace</text>
+<line x1="1056" y1="329" x2="1056" y2="381" stroke="#102c42" stroke-width="3"/>
+<line x1="1056" y1="381" x2="188" y2="381" stroke="#102c42" stroke-width="3"/>
+<line x1="188" y1="381" x2="188" y2="329" stroke="#102c42" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="620" y="368" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#102c42">Join by turn ID  ·  Keep both verdicts</text>
+<line x1="36" y1="416" x2="1204" y2="416" stroke="#678294" stroke-width="3"/>
+<text x="36" y="465" font-family="Arial, sans-serif" font-size="27" font-weight="700" text-anchor="start" fill="#102c42">Group by delivery time</text>
+<text x="36" y="507" font-family="Arial, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#426071">Grade Friday’s release and route.</text>
+<text x="660" y="465" font-family="Arial, sans-serif" font-size="27" font-weight="700" text-anchor="start" fill="#102c42">Measure review delay</text>
+<text x="660" y="507" font-family="Arial, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#426071">Time from display to billing’s decision.</text>
+</svg>

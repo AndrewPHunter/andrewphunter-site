@@ -1,0 +1,37 @@
+# Illustrative weekly counts. Each row has automated passes, automated reviews,
+# specialist passes, specialist reviews. Last row is the selected week.
+primary:
+  delivered: 1600
+  timeouts: 4
+  errors: 2
+  cost: 72
+  p95: 3.6
+  weeks: [[72,75,14,15], [80,82,16,16], [75,77,15,16], [77,80,15,15], [79,81,15,16], [78,80,15,15]]
+alternate:
+  delivered: 400
+  timeouts: 2
+  errors: 2
+  cost: 12
+  p95: 4.4
+  weeks: [[17,18,4,4], [18,19,4,4], [19,20,4,4], [20,21,4,5], [17,18,4,4], [18,20,3,5]]
+# The pooled percentile is measured across all replies.
+p95: 3.8
+disagreements:
+  - route: alternate
+    id: "Turn 1842"
+    result: "False pass"
+    decision: "Charge the fee"
+    finding: "The driver arrived at 12:18, after the noon cutoff. The rep saw a charge recommendation."
+    trace: "Retrieval returned the fee clause and its exception. The shorter prompt kept the arrival time and fee clause but dropped the exception."
+  - route: alternate
+    id: "Turn 1907"
+    result: "False pass"
+    decision: "Charge the fee"
+    finding: "The driver arrived 23 minutes late. The rep was told the customer owed the fee."
+    trace: "The search returned the fee clause alone. The actor never opened the linked exceptions. The prompt was already incomplete before any reduction."
+  - route: primary
+    id: "Turn 1326"
+    result: "False alarm"
+    decision: "Verify arrival time"
+    finding: "The arrival time was missing. Billing agreed that the rep needed to verify it."
+    trace: "The actor asked for the missing fact. The grader expected a yes or no decision and marked the request for clarification as a failure."

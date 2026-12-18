@@ -1,0 +1,113 @@
+{{- $data := transform.Unmarshal (.Page.Resources.Get "dashboard.yaml") -}}
+
+<fieldset class="q7" id="quality-dashboard">
+  <legend class="q7-hidden">Redelivery advice by model route</legend>
+  <div class="q7-top"><b>Redelivery advice</b><span>Illustrative data · Week 6</span></div>
+  {{ range $i, $route := slice "all" "primary" "alternate" }}
+    <input class="q7-hidden" type="radio" id="q7-{{ $route }}" name="quality-route" {{ if eq $i 0 }}checked{{ end }}>
+    <label for="q7-{{ $route }}">{{ if eq $i 0 }}All routes{{ else }}{{ title $route }}{{ end }}</label>
+  {{ end }}
+  {{ range $route := slice "all" "primary" "alternate" }}
+    {{ $sources := slice $data.primary $data.alternate }}
+    {{ $p95 := $data.p95 }}
+    {{ if ne $route "all" }}
+      {{ $source := index $data $route }}
+      {{ $sources = slice $source }}
+      {{ $p95 = $source.p95 }}
+    {{ end }}
+    {{ $delivered := 0 }}{{ $timeouts := 0 }}{{ $errors := 0 }}{{ $cost := 0 }}
+    {{ range $sources }}
+      {{ $delivered = add $delivered .delivered }}{{ $timeouts = add $timeouts .timeouts }}
+      {{ $errors = add $errors .errors }}{{ $cost = add $cost .cost }}
+    {{ end }}
+    {{ $requests := add $delivered $timeouts $errors }}
+    {{ $weeks := slice }}
+    {{ range $i, $_ := $data.primary.weeks }}
+      {{ $week := slice }}
+      {{ range $j := seq 0 3 }}
+        {{ $n := 0 }}
+        {{ range $sources }}{{ $n = add $n (index .weeks $i $j) }}{{ end }}
+        {{ $week = $week | append $n }}
+      {{ end }}
+      {{ $weeks = $weeks | append (dict "counts" $week) }}
+    {{ end }}
+    {{ $last := (index $weeks 5).counts }}
+    {{ $cases := $data.disagreements }}
+    {{ if ne $route "all" }}{{ $cases = where $cases "route" $route }}{{ end }}
+    {{ $overturned := len (where $cases "result" "False pass") }}
+    {{ $cleared := len (where $cases "result" "False alarm") }}
+    {{ $paired := sub (add (index $last 2) $overturned) $cleared }}
+    <div class="q7-panel q7-{{ $route }}" role="group" aria-label="{{ title $route }} route metrics">
+      <div class="q7-kpis">
+        <div>Delivered<b>{{ lang.FormatNumber 0 $delivered }}</b><small>{{ lang.FormatNumber 0 $requests }} requests</small></div>
+        <div>p95 latency<b>{{ $p95 }} s</b><small>To displayed reply</small></div>
+        <div>Failed requests<b>{{ printf "%.2f" (div (mul 100.0 (add $timeouts $errors)) $requests) }}%</b><small>{{ $timeouts }} timeouts · {{ $errors }} errors</small></div>
+        <div>Model cost<b>{{ printf "%.1f" (div (mul 100.0 $cost) $delivered) }}¢</b><small>Per delivered reply</small></div>
+      </div>
+      <div class="q7-quality">
+        {{ range $i := slice 0 2 }}
+          {{ $pass := index $last $i }}{{ $n := index $last (add $i 1) }}
+          <div class="{{ if eq $i 0 }}q7-auto{{ else }}q7-human{{ end }}">
+            <b>{{ if eq $i 0 }}Automated{{ else }}Billing review{{ end }}</b>
+            <div><strong>{{ printf "%g" (div (mul 100.0 $pass) $n) }}%</strong> {{ $pass }} of {{ $n }} passed</div>
+          </div>
+        {{ end }}
+      </div>
+      <div class="q7-plot">
+        <div class="q7-caption">Weekly pass rates · Random sample</div>
+        <svg viewBox="0 0 480 144" role="img" aria-label="Pass rates by week for automated and blind human review. Exact counts below.">
+          {{ range $pct := slice 100 80 60 }}
+            {{ $y := add 14 (mul 2 (sub 100 $pct)) }}
+            <path d="M52 {{ $y }}H462" stroke="#ced9dc" stroke-dasharray="3 3"/>
+            <text x="43" y="{{ add $y 4 }}" text-anchor="end">{{ $pct }}%</text>
+          {{ end }}
+          {{ range $i := slice 0 2 }}
+            {{ $points := "" }}
+            {{ range $j, $w := $weeks }}
+              {{ $x := add 52 (mul $j 82) }}
+              {{ $y := sub 214 (div (mul 200.0 (index $w.counts $i)) (index $w.counts (add $i 1))) }}
+              {{ $points = printf "%s%d,%.2f " $points $x $y }}
+              {{ if eq $i 0 }}<circle cx="{{ $x }}" cy="{{ $y }}" r="4" fill="#13617a"/>
+                <text x="{{ $x }}" y="132" text-anchor="middle">W{{ add $j 1 }}</text>
+              {{ else }}<rect x="{{ sub $x 3 }}" y="{{ sub $y 3 }}" width="6" height="6" fill="#a2590a"/>{{ end }}
+            {{ end }}
+            <polyline points="{{ $points }}" stroke="{{ if eq $i 0 }}#13617a{{ else }}#a2590a{{ end }}" stroke-width="2.4" fill="none"/>
+          {{ end }}
+        </svg>
+        <details><summary>Weekly pass counts</summary>
+          <div class="q7-counts"><b>Week</b><b>Automated</b><b>Billing</b>
+          {{ range $j, $w := $weeks }}
+            <span>W{{ add $j 1 }}</span><span>{{ index $w.counts 0 }} / {{ index $w.counts 1 }}</span><span>{{ index $w.counts 2 }} / {{ index $w.counts 3 }}</span>
+          {{ end }}</div>
+        </details>
+      </div>
+      {{ $n := index $last 3 }}
+      {{ $bothPass := sub $paired $overturned }}
+      {{ $bothFail := sub (sub $n $paired) $cleared }}
+      <div class="q7-status">
+        <b>Same {{ $n }} answers</b> · Automation passed {{ $paired }} · Billing passed {{ index $last 2 }}
+        <div class="q7-pairs" aria-hidden="true">
+          {{ range seq $bothPass }}<i></i>{{ end }}
+          {{ range seq $bothFail }}<i class="both-fail"></i>{{ end }}
+          {{ range seq $overturned }}<i class="miss">×</i>{{ end }}
+          {{ range seq $cleared }}<i class="alarm">!</i>{{ end }}
+        </div>
+        <div class="q7-key">
+          <span>Both passed {{ $bothPass }}</span>{{ if $bothFail }}<span>Both failed {{ $bothFail }}</span>{{ end }}
+          <span>False passes {{ $overturned }}</span><span>False alarms {{ $cleared }}</span>
+        </div>
+        <div>{{ $n }} reviews complete · 0 pending · 0 ungradable</div>
+      </div>
+      <div class="q7-cases">
+        <div class="q7-caption">Disagreements · Open a trace</div>
+        {{ range $cases }}
+          <details>
+            <summary><span>{{ .id }}</span><span>{{ title .route }}</span><b>{{ .result }}</b></summary>
+            <div><b>{{ .decision }}</b> · {{ .finding }}</div>
+            <div>{{ .trace }}</div>
+          </details>
+        {{ end }}
+      </div>
+    </div>
+  {{ end }}
+</fieldset>
