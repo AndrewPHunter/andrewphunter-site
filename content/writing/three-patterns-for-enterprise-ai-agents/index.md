@@ -3,7 +3,7 @@ title: "Three Patterns for Enterprise AI Agents"
 date: 2026-12-18
 draft: false
 description: "How I choose between the Tool Loop, the Actor and the Orchestrator for enterprise AI applications."
-image: "/images/agentic-systems-outside-in/social-share.jpg"
+image: "/images/three-patterns-for-enterprise-ai-agents/social-share.jpg"
 type: application
 category: applications
 tags: ["AI", "Architecture", "Agents", "Enterprise Architecture"]
